@@ -3,6 +3,12 @@ export interface Translations {
     title: string;
     description: string;
   };
+  notFound: {
+    title: string;
+    description: string;
+    backHome: string;
+    backBlog: string;
+  };
   a11y: {
     skipToContent: string;
     mainContent: string;

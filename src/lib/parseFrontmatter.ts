@@ -13,7 +13,8 @@ export interface ParsedPost {
 }
 
 export function parseFrontmatter(raw: string): ParsedPost {
-  const match = raw.match(/^---\r?\n([\s\S]*?)\r?\n---\r?\n([\s\S]*)$/);
+  const normalized = raw.replace(/^\uFEFF/, "").trimStart();
+  const match = normalized.match(/^---\r?\n([\s\S]*?)\r?\n---\r?\n([\s\S]*)$/);
   if (!match) {
     return { data: {}, content: raw.trim() };
   }

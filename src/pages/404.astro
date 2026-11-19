@@ -1,0 +1,80 @@
+---
+import Layout from "../layouts/Layout.astro";
+import Header from "../components/Header.astro";
+import Footer from "../components/Footer.astro";
+import { SITE } from "../config/site";
+import { useTranslations, getBlogPath } from "../i18n";
+import { getLocalePath } from "../i18n/config";
+
+const locale = "pt" as const;
+const t = useTranslations(locale);
+const homePath = getLocalePath(locale);
+const blogPath = getBlogPath(locale);
+---
+
+<Layout
+  locale={locale}
+  robots="noindex, follow"
+  includeCanonical={false}
+  title={`${t.notFound.title} — ${SITE.name}`}
+  description={t.notFound.description}
+>
+  <Header locale={locale} />
+  <main class="not-found" aria-label={t.a11y.mainContent} id="main-content">
+    <div class="container not-found-inner">
+      <p class="not-found-code" aria-hidden="true">404</p>
+      <h1 class="not-found-title">{t.notFound.title}</h1>
+      <p class="not-found-desc">{t.notFound.description}</p>
+      <div class="not-found-actions">
+        <a href={homePath} class="btn-primary">{t.notFound.backHome}</a>
+        <a href={blogPath} class="btn-outline">{t.notFound.backBlog}</a>
+      </div>
+    </div>
+  </main>
+  <Footer locale={locale} />
+</Layout>
+
+<style>
+  .not-found {
+    min-height: 60vh;
+    display: flex;
+    align-items: center;
+    padding: 6rem 0 4rem;
+  }
+
+  .not-found-inner {
+    text-align: center;
+    max-width: 36rem;
+    margin: 0 auto;
+  }
+
+  .not-found-code {
+    font-size: clamp(4rem, 12vw, 6rem);
+    font-weight: 700;
+    line-height: 1;
+    letter-spacing: -0.04em;
+    color: rgba(37, 99, 235, 0.35);
+    margin-bottom: 0.75rem;
+  }
+
+  .not-found-title {
+    font-size: clamp(1.5rem, 4vw, 2rem);
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    margin-bottom: 0.75rem;
+  }
+
+  .not-found-desc {
+    color: var(--text-muted);
+    font-size: 1rem;
+    line-height: 1.6;
+    margin-bottom: 2rem;
+  }
+
+  .not-found-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    justify-content: center;
+  }
+</style>

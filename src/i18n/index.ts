@@ -12,11 +12,11 @@ export function useTranslations(locale: Locale): Translations {
 }
 
 export function getBlogPath(locale: Locale): string {
-  return locale === "pt" ? "/blog" : `/${locale}/blog`;
+  return locale === "pt" ? "/blog/" : `/${locale}/blog/`;
 }
 
 export function getBlogPostPath(locale: Locale, slug: string): string {
-  return locale === "pt" ? `/blog/${slug}` : `/${locale}/blog/${slug}`;
+  return locale === "pt" ? `/blog/${slug}/` : `/${locale}/blog/${slug}/`;
 }
 
 export function getNavLinks(t: Translations, locale: Locale) {

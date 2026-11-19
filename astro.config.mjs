@@ -10,6 +10,7 @@ import { SECURITY_HEADERS } from './src/config/security-headers.ts';
 export default defineConfig({
   site: DEPLOY_SITE,
   base: DEPLOY_BASE,
+  trailingSlash: 'always',
   build: {
     inlineStylesheets: "always",
   },
@@ -23,6 +24,20 @@ export default defineConfig({
           en: 'en-US',
           es: 'es-ES',
         },
+      },
+      serialize(item) {
+        const lastmod = new Date().toISOString().slice(0, 10);
+        const links = item.links ? [...item.links] : [];
+        const defaultUrl =
+          links.find((link) => link.lang === 'pt-BR')?.url ?? item.url;
+        if (!links.some((link) => link.lang === 'x-default')) {
+          links.push({ url: defaultUrl, lang: 'x-default' });
+        }
+        return {
+          ...item,
+          lastmod,
+          links: links.length > 0 ? links : undefined,
+        };
       },
     }),
   ],

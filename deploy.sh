@@ -111,6 +111,7 @@ aws s3 sync dist/ "s3://${BUCKET_NAME}/" \
   --cache-control "public,max-age=31536000,immutable" \
   --exclude "index.html" \
   --exclude "*/index.html" \
+  --exclude "404.html" \
   --exclude "sitemap*.xml" \
   --exclude "robots.txt" \
   --region "$REGION" \
@@ -121,6 +122,7 @@ aws s3 sync dist/ "s3://${BUCKET_NAME}/" \
   --exclude "*" \
   --include "index.html" \
   --include "*/index.html" \
+  --include "404.html" \
   --include "sitemap*.xml" \
   --include "robots.txt" \
   --region "$REGION" \

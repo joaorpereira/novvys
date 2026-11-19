@@ -2,9 +2,15 @@ import type { Translations } from "../types";
 
 export const en: Translations = {
   meta: {
-    title: "Novvys — Software house in Belo Horizonte | Custom development",
+    title: "Novvys — Software house",
     description:
-      "Software house with a senior team of developers and experience across 10+ projects. Custom software, data platforms, and digital products with quality and expertise in Belo Horizonte, Brazil.",
+      "Senior software house in Belo Horizonte. Custom software, data platforms, and digital products — experience across 10+ projects.",
+  },
+  notFound: {
+    title: "Page not found",
+    description: "The address you requested does not exist or has moved. Head home or browse the blog.",
+    backHome: "Go to homepage",
+    backBlog: "View the blog",
   },
   a11y: {
     skipToContent: "Skip to main content",

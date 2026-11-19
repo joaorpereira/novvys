@@ -2,9 +2,15 @@ import type { Translations } from "../types";
 
 export const es: Translations = {
   meta: {
-    title: "Novvys — Software house en Belo Horizonte | Desarrollo a medida",
+    title: "Novvys — Software house",
     description:
-      "Software house con equipo sénior de desarrolladores y experiencia en más de 10 proyectos. Desarrollo a medida, plataformas de datos y productos digitales con calidad y expertise en Belo Horizonte, Brasil.",
+      "Software house sénior en Belo Horizonte. Desarrollo a medida, datos y productos digitales con calidad — experiencia en más de 10 proyectos.",
+  },
+  notFound: {
+    title: "Página no encontrada",
+    description: "La dirección que buscas no existe o fue movida. Vuelve al inicio o explora el blog.",
+    backHome: "Ir al inicio",
+    backBlog: "Ver el blog",
   },
   a11y: {
     skipToContent: "Ir al contenido principal",
