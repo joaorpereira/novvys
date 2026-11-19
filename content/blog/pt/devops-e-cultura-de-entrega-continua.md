@@ -6,6 +6,8 @@ author: Equipe Novvys
 category: DevOps
 ---
 
+DevOps é a cultura e o conjunto de práticas que unem desenvolvimento e operações para entregar software com mais velocidade, qualidade e confiabilidade — via CI/CD, automação e feedback rápido. Não é uma ferramenta única nem um cargo isolado; é o jeito de reduzir o tempo entre ideia e produção com menos atrito.
+
 DevOps não é uma ferramenta, não é um cargo e não é um conjunto fixo de tecnologias. DevOps é uma cultura — uma forma de trabalhar que elimina as barreiras entre desenvolvimento e operações para entregar software com mais velocidade, qualidade e confiabilidade.
 
 Mas como sair da teoria e implementar isso na prática? É o que vamos explorar neste artigo.

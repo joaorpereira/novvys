@@ -63,6 +63,53 @@ export const pt: Translations = {
     scrollLabel: "Scroll",
     scrollAria: "Rolar para métricas",
   },
+  definition: {
+    title: "O que é a Novvys?",
+    body: "A Novvys é uma software house: uma empresa de engenharia que projeta, constrói e evolui produtos digitais para outros negócios. Com time sênior enxuto, entregamos software sob medida, dados, nuvem e mobile de ponta a ponta — da descoberta ao go-live e à evolução contínua.",
+  },
+  faq: {
+    sectionLabel: "Perguntas frequentes",
+    title: "Dúvidas comuns sobre a Novvys",
+    description:
+      "Respostas diretas para quem avalia contratar uma software house sênior em Belo Horizonte ou remotamente no Brasil.",
+    items: [
+      {
+        question: "O que faz uma software house?",
+        answer:
+          "Uma software house é uma empresa especializada em projetar e desenvolver software para outras organizações. Na Novvys, isso inclui descoberta, arquitetura, implementação, deploy e evolução — com accountability de um time sênior, não só alocação de horas avulsas.",
+      },
+      {
+        question: "Quando contratar a Novvys em vez de freelancers?",
+        answer:
+          "Escolha a Novvys quando o problema exige ownership de ponta a ponta: arquitetura, qualidade, prazo e operação. Freelancers isolados funcionam bem para tarefas pontuais; produtos com risco técnico e integrações costumam precisar de um time coordenado.",
+      },
+      {
+        question: "Qual stack e senioridade o time usa?",
+        answer:
+          "Trabalhamos principalmente com TypeScript/React, Node.js, Python, PostgreSQL e AWS, escolhendo a stack pelo problema — não por moda. O time é composto por desenvolvedores sênior com experiência em mais de 10 projetos entregues.",
+      },
+      {
+        question: "Como funciona o engajamento e o preço?",
+        answer:
+          "Começamos com discovery, depois propomos projeto, sprints/retainer ou suporte contínuo. O preço é sob medida conforme escopo, integrações e prazo — sem planos SaaS genéricos. Detalhes em /services.md e pelo contato joao@novvys.com.",
+      },
+      {
+        question: "Vocês atendem só em Belo Horizonte?",
+        answer:
+          "Somos baseados em Belo Horizonte (MG), mas colaboramos remotamente com clientes em todo o Brasil e, quando o fuso permite, com times internacionais. Atendemos em português, inglês e espanhol.",
+      },
+      {
+        question: "Quanto tempo leva um projeto típico?",
+        answer:
+          "Discovery costuma ser curto (dias a poucas semanas). MVPs e incrementos de produto geralmente avançam em sprints semanais ou quinzenais. O prazo total depende do escopo — alinhamos marcos antes de iniciar.",
+      },
+      {
+        question: "Quais tipos de produto vocês já entregaram?",
+        answer:
+          "Entre os cases públicos estão MFCheck (fintech de crédito e compliance), Climatebase (empregos em clima) e Climate Week Network (rede global de Climate Weeks). Também construímos sistemas internos, APIs e plataformas de dados.",
+      },
+    ],
+  },
   clients: {
     label: "Tecnologias que dominamos",
   },
@@ -185,6 +232,8 @@ export const pt: Translations = {
     privacy: "Política de Privacidade",
     terms: "Termos de Uso",
     logoAria: "Novvys Software House",
+    llmsTxt: "llms.txt",
+    servicesMd: "Serviços & engajamento",
     serviceLinks: [
       "Desenvolvimento de Software",
       "Aplicações Mobile",
@@ -211,7 +260,9 @@ export const pt: Translations = {
     readMinutes: "min de leitura",
     backToBlog: "Voltar ao blog",
     publishedOn: "Publicado em",
+    updatedOn: "Atualizado em",
     by: "por",
+    authorRole: "Engenharia de software · Novvys",
     allPosts: "Todos os artigos",
     noPostsFound: "Nenhum artigo encontrado.",
     metaTitle: "Blog — Novvys Engineering",

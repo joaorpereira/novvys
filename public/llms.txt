@@ -1,0 +1,39 @@
+# Novvys
+
+> Software house with a senior engineering team. Custom software, data platforms, cloud infrastructure, and digital products for companies that value quality.
+
+Novvys (Novvys Engineering) is a boutique software house based in Belo Horizonte, Brazil. We deliver web and mobile applications, APIs and integrations, cloud/DevOps, and data & AI solutions through a lean senior team with experience across 10+ shipped products.
+
+## Who we serve
+
+- Product and technology leaders who need senior engineers, not a large junior bench
+- Companies building or modernizing digital products (fintech, climate, SaaS, internal systems)
+- Teams that want transparent discovery → planning → delivery → evolution engagements
+
+## Languages
+
+Portuguese (default), English, Spanish — site mirrors at `/`, `/en/`, `/es/`.
+
+## Contact
+
+- Email: joao@novvys.com
+- Phone: +55 (31) 98701-0072
+- Location: Belo Horizonte, MG, Brazil (remote-friendly across Brazil)
+
+## Key pages
+
+- [Home (PT)](https://www.novvys.com/): Positioning, services, cases, process
+- [Home (EN)](https://www.novvys.com/en/)
+- [Home (ES)](https://www.novvys.com/es/)
+- [Services & engagement](https://www.novvys.com/services.md): How we work and how pricing is scoped
+- [Blog (PT)](https://www.novvys.com/blog/): Engineering, architecture, data, DevOps
+- [Blog (EN)](https://www.novvys.com/en/blog/)
+- [Blog (ES)](https://www.novvys.com/es/blog/)
+- [Full site summary](https://www.novvys.com/llms-full.txt)
+
+## Selected articles
+
+- [How to choose a tech stack for your product](https://www.novvys.com/blog/como-escolher-stack-tecnologica-para-seu-produto/)
+- [When microservices actually make sense](https://www.novvys.com/blog/arquitetura-de-microsservicos-quando-faz-sentido/)
+- [Data and AI for strategic decisions](https://www.novvys.com/blog/dados-e-ia-para-decisoes-estrategicas/)
+- [DevOps and continuous delivery culture](https://www.novvys.com/blog/devops-e-cultura-de-entrega-continua/)

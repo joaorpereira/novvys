@@ -1,0 +1,58 @@
+# Novvys — full site summary for AI agents
+
+Source: https://www.novvys.com/ · Updated: 2026-11-19
+Also see: https://www.novvys.com/llms.txt · https://www.novvys.com/services.md
+
+## Positioning
+
+Novvys (Novvys Engineering) is a boutique software house in Belo Horizonte, Brazil. A lean senior team builds custom software, data platforms, cloud infrastructure, mobile apps, and digital products. Experience across 10+ delivered projects. Languages: Portuguese, English, Spanish.
+
+Contact: joao@novvys.com · +55 (31) 98701-0072
+
+## Definition
+
+Novvys is a software house: a specialized engineering company that designs, builds, and evolves digital products for other businesses. Unlike staffing marketplaces or pure freelance networks, Novvys owns delivery end-to-end — discovery, architecture, implementation, deploy, and ongoing evolution — with senior developers accountable for quality.
+
+## Services
+
+1. Desenvolvimento de Software — web apps and corporate systems built to scale
+2. Aplicações Mobile — native and hybrid apps
+3. Infraestrutura e Nuvem — cloud architecture, DevOps, resilient infra
+4. Integrações e APIs — systems connectivity and automation
+5. Dados & Inteligência — data pipelines, analytics, applied AI
+6. Suporte & Evolução — maintenance, monitoring, continuous improvement
+
+## Process
+
+1. Descoberta — understand business, challenges, goals
+2. Planejamento — architecture, roadmap, incremental deliveries
+3. Desenvolvimento — agile sprints with continuous feedback
+4. Entrega — secure deploy, rigorous tests, accompanied go-live
+5. Evolução — monitoring, optimization, continuous product evolution
+
+## Selected cases
+
+- MFCheck (fintech) — credit, risk, and compliance platform (CPF/CNPJ, scoring, reports) — https://www.mfcheck.com.br/
+- Climatebase (climate) — global climate jobs and talent platform — https://climatebase.org/
+- Climate Week Network (climate) — global Climate Weeks network and organizer tools — https://climateweeknetwork.org/
+
+## Engagement (summary)
+
+Custom quotes after discovery. Models: discovery, project delivery, sprint/retainer capacity, support & evolution. Cost drivers: scope, integrations, seniority, SLA, timeline. Details: https://www.novvys.com/services.md
+
+## Blog posts (PT canonical; EN/ES mirrors under /en/ and /es/)
+
+1. Como escolher stack tecnológica para o seu produto (2026-06-15) — Engineering
+   https://www.novvys.com/blog/como-escolher-stack-tecnologica-para-seu-produto/
+2. Arquitetura de microsserviços: quando realmente faz sentido adotar (2026-06-08) — Architecture
+   https://www.novvys.com/blog/arquitetura-de-microsservicos-quando-faz-sentido/
+3. Como usar dados e IA para tomar decisões estratégicas no seu negócio (2026-06-01) — Data & AI
+   https://www.novvys.com/blog/dados-e-ia-para-decisoes-estrategicas/
+4. DevOps e cultura de entrega contínua: da teoria à prática (2026-05-22) — DevOps
+   https://www.novvys.com/blog/devops-e-cultura-de-entrega-continua/
+
+## Locale URLs
+
+- PT: https://www.novvys.com/
+- EN: https://www.novvys.com/en/
+- ES: https://www.novvys.com/es/

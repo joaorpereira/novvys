@@ -6,6 +6,8 @@ author: Equipo Novvys
 category: Arquitectura
 ---
 
+Los microservicios valen la pena cuando hay dominios claros, equipos que necesitan publicar de forma independiente y cuellos de botella reales de escala — no como estándar "moderno" el día uno. La mayoría de productos debería empezar con un monolito bien estructurado y solo extraer servicios cuando el costo de coordinación lo justifique.
+
 La arquitectura de microservicios se ha convertido en casi sinónimo de software "moderno". Cualquier mención de escalabilidad, independencia o resiliencia parece llevar directamente a descomponer todo en pequeños servicios. Pero esta reputación esconde una verdad más matizada: los microservicios tienen costos significativos y no todos los contextos justifican pagarlos.
 
 ## ¿Qué son los microservicios?

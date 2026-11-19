@@ -5,6 +5,7 @@ import Footer from "../../../components/Footer.astro";
 import BlogPostPage from "../../../components/BlogPostPage.astro";
 import { getAllPosts } from "../../../lib/blog";
 import { getPostBySlug } from "../../../lib/blogPostContent";
+import { getPostFaqs } from "../../../lib/blogFaqs";
 import { useTranslations, getBlogPath, getBlogPostPath } from "../../../i18n";
 
 export function getStaticPaths() {
@@ -24,6 +25,8 @@ if (!post) {
 
 const blogPath = getBlogPath(locale);
 const postPath = getBlogPostPath(locale, post.slug);
+const faqs = getPostFaqs(post.slug, locale);
+const modifiedTime = "2026-11-19";
 ---
 
 <Layout
@@ -34,8 +37,10 @@ const postPath = getBlogPostPath(locale, post.slug);
     description: post.description,
     canonicalPath: postPath,
     publishedTime: post.date,
+    modifiedTime,
     author: post.author,
     category: post.category,
+    faqs,
     breadcrumbs: [
       { name: "Novvys", path: "/" },
       { name: "Blog", path: blogPath },
@@ -45,7 +50,7 @@ const postPath = getBlogPostPath(locale, post.slug);
 >
   <Header locale={locale} />
   <main aria-label={t.a11y.mainContent}>
-    <BlogPostPage post={post} locale={locale} />
+    <BlogPostPage post={post} locale={locale} faqs={faqs} modifiedTime={modifiedTime} />
   </main>
   <Footer locale={locale} />
 </Layout>

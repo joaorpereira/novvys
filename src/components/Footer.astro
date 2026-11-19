@@ -97,6 +97,10 @@ const currentYear = new Date().getFullYear();
 
     <div class="footer-bottom">
       <p>&copy; {currentYear} {t.footer.copyright}</p>
+      <div class="footer-agent">
+        <a href={withBase("llms.txt")}>{t.footer.llmsTxt}</a>
+        <a href={withBase("services.md")}>{t.footer.servicesMd}</a>
+      </div>
     </div>
   </div>
 </footer>
@@ -222,6 +226,21 @@ const currentYear = new Date().getFullYear();
     color: rgba(255, 255, 255, 0.4);
   }
 
+  .footer-agent {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.25rem;
+  }
+
+  .footer-agent a {
+    color: rgba(255, 255, 255, 0.45);
+    transition: color 0.2s;
+  }
+
+  .footer-agent a:hover {
+    color: #ffffff;
+  }
+
   @media (min-width: 640px) {
     .footer-grid {
       grid-template-columns: repeat(2, 1fr);
@@ -249,3 +268,4 @@ const currentYear = new Date().getFullYear();
     }
   }
 </style>
+

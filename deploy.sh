@@ -114,6 +114,9 @@ aws s3 sync dist/ "s3://${BUCKET_NAME}/" \
   --exclude "404.html" \
   --exclude "sitemap*.xml" \
   --exclude "robots.txt" \
+  --exclude "llms.txt" \
+  --exclude "llms-full.txt" \
+  --exclude "services.md" \
   --region "$REGION" \
   --profile "$AWS_PROFILE"
 
@@ -125,6 +128,9 @@ aws s3 sync dist/ "s3://${BUCKET_NAME}/" \
   --include "404.html" \
   --include "sitemap*.xml" \
   --include "robots.txt" \
+  --include "llms.txt" \
+  --include "llms-full.txt" \
+  --include "services.md" \
   --region "$REGION" \
   --profile "$AWS_PROFILE"
 

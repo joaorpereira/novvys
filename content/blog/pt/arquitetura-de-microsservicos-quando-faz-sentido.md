@@ -6,6 +6,8 @@ author: Equipe Novvys
 category: Arquitetura
 ---
 
+Microsserviços valem a pena quando há domínios claros, times que precisam publicar de forma independente e gargalos reais de escala — não como padrão “moderno” no dia um. A maioria dos produtos deveria começar com um monólito bem estruturado e só extrair serviços quando o custo de coordenação justificar.
+
 Microsserviços viraram sinônimo de "arquitetura moderna". Em conferências, artigos e conversas de corredor, a pressão para adotar essa abordagem é constante. Mas a realidade é mais complexa: a maioria dos produtos não precisa — e não deveria — começar com microsserviços.
 
 ## O que são microsserviços, de fato

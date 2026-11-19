@@ -6,6 +6,8 @@ author: João Paulo Rodrigues Pereira
 category: Engenharia
 ---
 
+Escolher a stack tecnológica de um produto é decidir, antes do primeiro commit, quais linguagens, frameworks, bancos e infraestrutura sustentam entrega, contratação e escala. Na Novvys, essa conversa vem antes do código porque migrar depois — com usuários e integrações — quase sempre custa mais do que o orçamento inicial previa.
+
 Na Novvys, a conversa sobre stack aparece antes da primeira linha de código. Sempre.
 
 Não por ritual. Por custo. Trocar linguagem, framework ou banco depois que o produto já tem usuário e integração consome tempo que a maioria das empresas não coloca no orçamento inicial.
@@ -54,6 +56,13 @@ Infraestrutura, licenças, manutenção e o salário que o mercado cobra para aq
 Algumas stacks escalam horizontalmente sem muita cirurgia. Outras pedem redesign cedo. Você não precisa desenhar para dez milhões de usuários no dia um; precisa saber onde o limite aparece e o que muda quando ele chegar.
 
 ## Combinações que aparecem com frequência
+
+| Combinação | Melhor para | Cuidado |
+|---|---|---|
+| React + Node + PostgreSQL | SaaS e apps web com time enxuto | Evite microsserviços cedo demais |
+| Next.js + TypeScript | Produto com SEO e performance de página | Complexidade de rendering se o time for iniciante |
+| Python + FastAPI | APIs de dados / integração com modelos | Front separado exige mais coordenação |
+| React Native ou Flutter | App iOS + Android com um time | Nem todo módulo nativo cabe bem no híbrido |
 
 <figure class="blog-figure">
   <img src="/images/blog/stack-combinations-pt.svg" alt="Quadro comparando quatro combinações de stack: React com Node, Next.js, Python com FastAPI e React Native ou Flutter" width="760" height="360" loading="lazy" decoding="async" />

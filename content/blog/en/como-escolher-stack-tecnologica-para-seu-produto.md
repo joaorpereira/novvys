@@ -6,6 +6,8 @@ author: João Paulo Rodrigues Pereira
 category: Engineering
 ---
 
+Choosing a product tech stack means deciding, before the first commit, which languages, frameworks, databases, and infrastructure will support delivery, hiring, and scale. At Novvys that conversation comes before code because migrating later — with users and integrations — almost always costs more than the initial budget assumed.
+
 At Novvys, the stack conversation shows up before the first line of code. Every time.
 
 Not as a ritual. As a cost issue. Changing language, framework, or database after the product already has users and integrations eats time that most companies do not budget for upfront.
@@ -54,6 +56,13 @@ Infrastructure, licenses, maintenance, and market rates for that stack all count
 Some stacks scale horizontally without much surgery. Others need a redesign early. You do not need to design for ten million users on day one; you need to know where the limit shows up and what changes when it does.
 
 ## Combinations that show up often
+
+| Combination | Best for | Watch out |
+|---|---|---|
+| React + Node + PostgreSQL | SaaS and web apps with a lean team | Avoid microservices too early |
+| Next.js + TypeScript | Products where SEO and page speed drive revenue | Rendering complexity if the team is junior |
+| Python + FastAPI | Data APIs / model integrations | A separate front end needs more coordination |
+| React Native or Flutter | iOS + Android with one team | Not every native module fits hybrid cleanly |
 
 <figure class="blog-figure">
   <img src="/images/blog/stack-combinations-en.svg" alt="Comparison grid of four stack combinations: React with Node, Next.js, Python with FastAPI, and React Native or Flutter" width="760" height="360" loading="lazy" decoding="async" />

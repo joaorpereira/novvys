@@ -63,6 +63,53 @@ export const en: Translations = {
     scrollLabel: "Scroll",
     scrollAria: "Scroll to metrics",
   },
+  definition: {
+    title: "What is Novvys?",
+    body: "Novvys is a software house: an engineering company that designs, builds, and evolves digital products for other businesses. With a lean senior team, we deliver custom software, data, cloud, and mobile end to end — from discovery through go-live and ongoing evolution.",
+  },
+  faq: {
+    sectionLabel: "FAQ",
+    title: "Common questions about Novvys",
+    description:
+      "Straight answers for teams evaluating a senior software house in Belo Horizonte or remotely across Brazil.",
+    items: [
+      {
+        question: "What does a software house do?",
+        answer:
+          "A software house designs and builds software for other organizations. At Novvys that means discovery, architecture, implementation, deploy, and evolution — with a senior team accountable for outcomes, not just ad-hoc hours.",
+      },
+      {
+        question: "When should we hire Novvys instead of freelancers?",
+        answer:
+          "Choose Novvys when you need end-to-end ownership: architecture, quality, timeline, and operations. Freelancers work well for narrow tasks; products with technical risk and integrations usually need a coordinated team.",
+      },
+      {
+        question: "What stack and seniority do you use?",
+        answer:
+          "We mainly use TypeScript/React, Node.js, Python, PostgreSQL, and AWS, choosing the stack for the problem — not the trend. The team is senior engineers with experience across 10+ shipped projects.",
+      },
+      {
+        question: "How do engagement and pricing work?",
+        answer:
+          "We start with discovery, then propose a project, sprint/retainer capacity, or ongoing support. Pricing is custom based on scope, integrations, and timeline — no generic SaaS plans. See /services.md or email joao@novvys.com.",
+      },
+      {
+        question: "Do you only work in Belo Horizonte?",
+        answer:
+          "We are based in Belo Horizonte (MG) and collaborate remotely across Brazil and, when time zones allow, with international teams. We work in Portuguese, English, and Spanish.",
+      },
+      {
+        question: "How long does a typical project take?",
+        answer:
+          "Discovery is usually short (days to a few weeks). MVPs and product increments move in weekly or biweekly sprints. Overall timeline depends on scope — we align milestones before kickoff.",
+      },
+      {
+        question: "What kinds of products have you shipped?",
+        answer:
+          "Public cases include MFCheck (fintech credit/compliance), Climatebase (climate jobs), and Climate Week Network (global Climate Weeks). We also build internal systems, APIs, and data platforms.",
+      },
+    ],
+  },
   clients: {
     label: "Technologies we master",
   },
@@ -181,6 +228,8 @@ export const en: Translations = {
     privacy: "Privacy Policy",
     terms: "Terms of Use",
     logoAria: "Novvys Software House",
+    llmsTxt: "llms.txt",
+    servicesMd: "Services & engagement",
     serviceLinks: [
       "Software Development",
       "Mobile Applications",
@@ -207,7 +256,9 @@ export const en: Translations = {
     readMinutes: "min read",
     backToBlog: "Back to blog",
     publishedOn: "Published on",
+    updatedOn: "Updated on",
     by: "by",
+    authorRole: "Software engineering · Novvys",
     allPosts: "All articles",
     noPostsFound: "No articles found.",
     metaTitle: "Blog — Novvys Engineering",

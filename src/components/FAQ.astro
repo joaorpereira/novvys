@@ -1,0 +1,109 @@
+---
+import type { Locale } from "../i18n/config";
+import { useTranslations } from "../i18n";
+
+interface Props {
+  locale: Locale;
+}
+
+const { locale } = Astro.props;
+const t = useTranslations(locale);
+---
+
+<section class="faq" id="faq" aria-labelledby="faq-heading">
+  <div class="container">
+    <div class="faq-header reveal">
+      <span class="section-label">{t.faq.sectionLabel}</span>
+      <h2 class="faq-title" id="faq-heading">{t.faq.title}</h2>
+      <p class="faq-desc">{t.faq.description}</p>
+    </div>
+
+    <div class="faq-list">
+      {
+        t.faq.items.map((item, index) => (
+          <details class="faq-item reveal" style={`--reveal-delay: ${index * 60}ms`} name="novvys-faq">
+            <summary class="faq-question">{item.question}</summary>
+            <p class="faq-answer">{item.answer}</p>
+          </details>
+        ))
+      }
+    </div>
+  </div>
+</section>
+
+<style>
+  .faq {
+    padding: 5rem 0;
+    background: var(--bg-secondary);
+    border-top: 1px solid rgba(255, 255, 255, 0.06);
+  }
+
+  .faq-header {
+    max-width: 40rem;
+    margin-bottom: 2.5rem;
+  }
+
+  .faq-title {
+    font-size: clamp(1.5rem, 3vw, 2rem);
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    margin-bottom: 0.75rem;
+  }
+
+  .faq-desc {
+    color: var(--text-muted);
+    font-size: 1rem;
+    line-height: 1.65;
+  }
+
+  .faq-list {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+    max-width: 48rem;
+  }
+
+  .faq-item {
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 0.75rem;
+    background: rgba(7, 17, 31, 0.45);
+    padding: 0;
+  }
+
+  .faq-question {
+    cursor: pointer;
+    list-style: none;
+    padding: 1.125rem 1.25rem;
+    font-size: 1rem;
+    font-weight: 600;
+    letter-spacing: -0.01em;
+  }
+
+  .faq-question::-webkit-details-marker {
+    display: none;
+  }
+
+  .faq-question::after {
+    content: "+";
+    float: right;
+    color: #60a5fa;
+    font-weight: 500;
+  }
+
+  .faq-item[open] .faq-question::after {
+    content: "–";
+  }
+
+  .faq-question:focus-visible {
+    outline: 2px solid #60a5fa;
+    outline-offset: -2px;
+    border-radius: 0.75rem;
+  }
+
+  .faq-answer {
+    padding: 0 1.25rem 1.25rem;
+    color: var(--text-muted);
+    font-size: 0.9375rem;
+    line-height: 1.7;
+  }
+</style>

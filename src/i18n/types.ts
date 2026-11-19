@@ -50,6 +50,16 @@ export interface Translations {
     scrollLabel: string;
     scrollAria: string;
   };
+  definition: {
+    title: string;
+    body: string;
+  };
+  faq: {
+    sectionLabel: string;
+    title: string;
+    description: string;
+    items: { question: string; answer: string }[];
+  };
   clients: {
     label: string;
   };
@@ -94,6 +104,8 @@ export interface Translations {
     privacy: string;
     terms: string;
     logoAria: string;
+    llmsTxt: string;
+    servicesMd: string;
     serviceLinks: string[];
     solutionLinks: string[];
   };
@@ -105,7 +117,9 @@ export interface Translations {
     readMinutes: string;
     backToBlog: string;
     publishedOn: string;
+    updatedOn: string;
     by: string;
+    authorRole: string;
     allPosts: string;
     noPostsFound: string;
     metaTitle: string;

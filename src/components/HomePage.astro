@@ -4,11 +4,13 @@ import { useTranslations } from "../i18n";
 import Layout from "../layouts/Layout.astro";
 import Header from "./Header.astro";
 import Hero from "./Hero.astro";
+import Definition from "./Definition.astro";
 import ClientsStrip from "./ClientsStrip.astro";
 import Stats from "./Stats.astro";
 import Services from "./Services.astro";
 import Cases from "./Cases.astro";
 import Process from "./Process.astro";
+import FAQ from "./FAQ.astro";
 import CTA from "./CTA.astro";
 import Footer from "./Footer.astro";
 
@@ -20,15 +22,17 @@ const { locale } = Astro.props;
 const t = useTranslations(locale);
 ---
 
-<Layout locale={locale}>
+<Layout locale={locale} faqs={t.faq.items}>
   <Header locale={locale} />
   <main id="main-content" tabindex="-1" aria-label={t.a11y.mainContent}>
     <Hero locale={locale} />
+    <Definition locale={locale} />
     <ClientsStrip locale={locale} />
     <Stats locale={locale} />
     <Services locale={locale} />
     <Cases locale={locale} />
     <Process locale={locale} />
+    <FAQ locale={locale} />
     <CTA locale={locale} />
   </main>
   <Footer locale={locale} />

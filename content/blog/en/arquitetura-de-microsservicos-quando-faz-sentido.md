@@ -6,6 +6,8 @@ author: Novvys Team
 category: Architecture
 ---
 
+Microservices are worth it when domains are clear, teams need independent releases, and there are real scale bottlenecks — not as a default "modern" choice on day one. Most products should start with a well-structured monolith and extract services only when coordination cost justifies it.
+
 Microservices architecture has become almost synonymous with "modern" software. Any mention of scalability, independence, or resilience seems to lead directly to decomposing everything into small services. But this reputation hides a more nuanced truth: microservices come with significant costs, and not every context justifies paying them.
 
 ## What Are Microservices?

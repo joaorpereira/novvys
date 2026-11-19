@@ -63,6 +63,53 @@ export const es: Translations = {
     scrollLabel: "Scroll",
     scrollAria: "Desplazar a métricas",
   },
+  definition: {
+    title: "¿Qué es Novvys?",
+    body: "Novvys es una software house: una empresa de ingeniería que diseña, construye y evoluciona productos digitales para otros negocios. Con un equipo sénior reducido, entregamos software a medida, datos, nube y mobile de extremo a extremo — del discovery al go-live y la evolución continua.",
+  },
+  faq: {
+    sectionLabel: "Preguntas frecuentes",
+    title: "Dudas comunes sobre Novvys",
+    description:
+      "Respuestas directas para quien evalúa contratar una software house sénior en Belo Horizonte o de forma remota en Brasil.",
+    items: [
+      {
+        question: "¿Qué hace una software house?",
+        answer:
+          "Una software house diseña y desarrolla software para otras organizaciones. En Novvys eso incluye discovery, arquitectura, implementación, deploy y evolución — con un equipo sénior responsable del resultado, no solo horas sueltas.",
+      },
+      {
+        question: "¿Cuándo contratar Novvys en lugar de freelancers?",
+        answer:
+          "Elija Novvys cuando el problema exige ownership de punta a punta: arquitectura, calidad, plazo y operación. Los freelancers funcionan bien para tareas puntuales; productos con riesgo técnico e integraciones suelen necesitar un equipo coordinado.",
+      },
+      {
+        question: "¿Qué stack y seniority usa el equipo?",
+        answer:
+          "Trabajamos principalmente con TypeScript/React, Node.js, Python, PostgreSQL y AWS, eligiendo el stack por el problema — no por moda. El equipo son desarrolladores sénior con experiencia en más de 10 proyectos entregados.",
+      },
+      {
+        question: "¿Cómo funcionan el engagement y el precio?",
+        answer:
+          "Empezamos con discovery y luego proponemos proyecto, sprints/retainer o soporte continuo. El precio es a medida según alcance, integraciones y plazo — sin planes SaaS genéricos. Detalles en /services.md o en joao@novvys.com.",
+      },
+      {
+        question: "¿Solo atienden en Belo Horizonte?",
+        answer:
+          "Estamos basados en Belo Horizonte (MG) y colaboramos de forma remota en todo Brasil y, cuando el huso horario lo permite, con equipos internacionales. Trabajamos en portugués, inglés y español.",
+      },
+      {
+        question: "¿Cuánto tarda un proyecto típico?",
+        answer:
+          "El discovery suele ser corto (días a pocas semanas). Los MVP e incrementos de producto avanzan en sprints semanales o quincenales. El plazo total depende del alcance — alineamos hitos antes de empezar.",
+      },
+      {
+        question: "¿Qué tipos de producto han entregado?",
+        answer:
+          "Entre los cases públicos están MFCheck (fintech de crédito y compliance), Climatebase (empleos en clima) y Climate Week Network (red global de Climate Weeks). También construimos sistemas internos, APIs y plataformas de datos.",
+      },
+    ],
+  },
   clients: {
     label: "Tecnologías que dominamos",
   },
@@ -185,6 +232,8 @@ export const es: Translations = {
     privacy: "Política de Privacidad",
     terms: "Términos de Uso",
     logoAria: "Novvys Software House",
+    llmsTxt: "llms.txt",
+    servicesMd: "Servicios y engagement",
     serviceLinks: [
       "Desarrollo de Software",
       "Aplicaciones Mobile",
@@ -211,7 +260,9 @@ export const es: Translations = {
     readMinutes: "min de lectura",
     backToBlog: "Volver al blog",
     publishedOn: "Publicado el",
+    updatedOn: "Actualizado el",
     by: "por",
+    authorRole: "Ingeniería de software · Novvys",
     allPosts: "Todos los artículos",
     noPostsFound: "No se encontraron artículos.",
     metaTitle: "Blog — Novvys Engineering",
