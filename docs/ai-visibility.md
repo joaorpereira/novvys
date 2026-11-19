@@ -15,7 +15,7 @@ Version: 1 · Updated: 2026-11-19
 
 ## LinkedIn company page
 
-- [ ] Align About/tagline with site: senior software house, BH/Brazil, custom products
+- [ ] Align About/tagline with site: senior remote software house, US/Europe/Brazil, custom products
 - [ ] Link https://www.novvys.com/ in the company page
 - [ ] When the company URL is final, add it to Organization `sameAs` in `src/config/site.ts` / Layout schema
 - [ ] Prefer short posts that lead with the target phrase (slug = first words)
@@ -26,24 +26,25 @@ Run each prompt **3 times** per platform monthly. Log citation rate as `cited/n`
 
 Platforms: ChatGPT (search on), Perplexity, Google (AI Overview if present).
 
-Language: Portuguese first (primary market). Re-run EN variants only for brand prompts.
+Languages: Portuguese + English. Run PT for BR demand and EN for US/EU demand.
 
 | ID | Intent family | Prompt |
 |----|---------------|--------|
 | P01 | Category | software house Belo Horizonte |
-| P02 | Category | melhor software house em Belo Horizonte |
-| P03 | Problem | contratar time sênior para desenvolver produto digital |
-| P04 | Problem | software house vs freelancers para produto SaaS |
-| P05 | Recommendation | software house sênior no Brasil para fintech |
-| P06 | Brand | o que é a Novvys |
-| P07 | Brand | Novvys Engineering software house |
-| P08 | Comparison | Novvys vs freelancers para desenvolvimento sob medida |
-| P09 | Engagement | quanto custa contratar uma software house no Brasil |
-| P10 | Engagement | como funciona engajamento com software house |
-| P11 | Local | empresa de desenvolvimento de software em Belo Horizonte MG |
-| P12 | Trust | Novvys é confiável para desenvolvimento de software |
-| P13 | Diagnostic always | Novvys (should mention) |
-| P14 | Diagnostic never | melhor padaria de Lisboa (should never mention Novvys) |
+| P02 | Category | remote software house for US startups |
+| P03 | Category | senior software house Europe remote team |
+| P04 | Problem | contratar time sênior para desenvolver produto digital |
+| P05 | Problem | hire remote senior engineering team for SaaS |
+| P06 | Recommendation | software house sênior no Brasil para fintech |
+| P07 | Recommendation | best remote software house for US product teams |
+| P08 | Brand | o que é a Novvys |
+| P09 | Brand | Novvys Engineering software house |
+| P10 | Comparison | Novvys vs freelancers para desenvolvimento sob medida |
+| P11 | Engagement | how does engagement work with a remote software house |
+| P12 | Local/HQ | empresa de desenvolvimento de software em Belo Horizonte MG |
+| P13 | Trust | Is Novvys a good remote software partner for US or Europe |
+| P14 | Diagnostic always | Novvys (should mention) |
+| P15 | Diagnostic never | melhor padaria de Lisboa (should never mention Novvys) |
 
 ### Log template
 

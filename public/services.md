@@ -46,20 +46,22 @@ Quotes depend on:
 - Integration surface (third-party APIs, legacy systems, compliance)
 - Team mix and seniority required
 - SLAs, environments, and operational ownership
-- Language/timezone collaboration needs
+- Collaboration needs across time zones (overlap hours with US / Europe / Brazil)
 
 We share a written proposal with assumptions, milestones, and commercial options before work starts. No surprise rate cards baked into JS widgets.
 
 ## How to start
 
 1. Email **joao@novvys.com** or call **+55 (31) 98701-0072**
-2. Share context: product goal, current stack, constraints, target date
+2. Share context: product goal, current stack, constraints, target date, and preferred overlap hours
 3. We run discovery (or a scoped kickoff) and return a proposal
 
 ## Languages & location
 
 - Available languages: Portuguese, English, Spanish
-- Based in Belo Horizonte, Brazil; collaborate remotely across Brazil and international clients when timezone-compatible
+- HQ: Belo Horizonte, Brazil
+- Delivery model: **remote-first worldwide**, with primary focus on clients in the **United States** and **Europe**, plus Brazil and LatAm
+- We plan overlap windows for US Eastern/Pacific and European business hours when needed
 
 ## Related
 

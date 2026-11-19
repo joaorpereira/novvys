@@ -4,7 +4,7 @@ export const pt: Translations = {
   meta: {
     title: "Novvys — Software house",
     description:
-      "Software house sênior em Belo Horizonte. Desenvolvimento sob medida, dados e produtos digitais com qualidade — experiência em 10+ projetos.",
+      "Software house sênior remota para EUA, Europa e Brasil. Desenvolvimento sob medida, dados e produtos digitais com qualidade — experiência em 10+ projetos.",
   },
   notFound: {
     title: "Página não encontrada",
@@ -46,7 +46,7 @@ export const pt: Translations = {
     title: "Sua software house para construir o",
     titleHighlight: "futuro.",
     subtitle:
-      "Somos uma software house formada por desenvolvedores sênior com experiência em mais de 10 projetos. Entregamos software sob medida, plataformas de dados e produtos digitais com expertise técnica e foco em qualidade.",
+      "Somos uma software house remota formada por desenvolvedores sênior com experiência em mais de 10 projetos. Atendemos times nos EUA, Europa e Brasil com software sob medida, dados e produtos digitais de alta qualidade.",
     ctaPrimary: "Conhecer serviços",
     ctaSecondary: "Ver cases",
     highlights: [
@@ -65,13 +65,13 @@ export const pt: Translations = {
   },
   definition: {
     title: "O que é a Novvys?",
-    body: "A Novvys é uma software house: uma empresa de engenharia que projeta, constrói e evolui produtos digitais para outros negócios. Com time sênior enxuto, entregamos software sob medida, dados, nuvem e mobile de ponta a ponta — da descoberta ao go-live e à evolução contínua.",
+    body: "A Novvys é uma software house remota: uma empresa de engenharia que projeta, constrói e evolui produtos digitais para times nos EUA, Europa e Brasil. Com time sênior enxuto, entregamos software sob medida, dados, nuvem e mobile de ponta a ponta — da descoberta ao go-live e à evolução contínua.",
   },
   faq: {
     sectionLabel: "Perguntas frequentes",
     title: "Dúvidas comuns sobre a Novvys",
     description:
-      "Respostas diretas para quem avalia contratar uma software house sênior em Belo Horizonte ou remotamente no Brasil.",
+      "Respostas diretas para quem avalia contratar uma software house sênior remota — com foco em clientes nos Estados Unidos, Europa e Brasil.",
     items: [
       {
         question: "O que faz uma software house?",
@@ -94,9 +94,9 @@ export const pt: Translations = {
           "Começamos com discovery, depois propomos projeto, sprints/retainer ou suporte contínuo. O preço é sob medida conforme escopo, integrações e prazo — sem planos SaaS genéricos. Detalhes em /services.md e pelo contato joao@novvys.com.",
       },
       {
-        question: "Vocês atendem só em Belo Horizonte?",
+        question: "Vocês trabalham só no Brasil?",
         answer:
-          "Somos baseados em Belo Horizonte (MG), mas colaboramos remotamente com clientes em todo o Brasil e, quando o fuso permite, com times internacionais. Atendemos em português, inglês e espanhol.",
+          "Não. Somos remote-first worldwide, com HQ em Belo Horizonte e foco principal em clientes nos Estados Unidos e na Europa (também Brasil e LatAm). Planejamos janelas de overlap com horários US e europeus. Atendemos em português, inglês e espanhol.",
       },
       {
         question: "Quanto tempo leva um projeto típico?",
@@ -222,12 +222,12 @@ export const pt: Translations = {
     ariaLabel: "Entre em contato",
   },
   footer: {
-    desc: "Software house em Belo Horizonte com time sênior de desenvolvedores. Experiência em 10+ projetos e foco em qualidade em cada entrega.",
+    desc: "Software house remota com time sênior — EUA, Europa e Brasil. Experiência em 10+ projetos e foco em qualidade em cada entrega.",
     navigation: "Navegação",
     services: "Serviços",
     solutions: "Soluções",
     contact: "Contato",
-    location: "Belo Horizonte, Brasil",
+    location: "Remoto worldwide · HQ Belo Horizonte, Brasil",
     copyright: "Novvys Engineering. Todos os direitos reservados.",
     privacy: "Política de Privacidade",
     terms: "Termos de Uso",

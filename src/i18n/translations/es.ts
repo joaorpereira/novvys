@@ -4,7 +4,7 @@ export const es: Translations = {
   meta: {
     title: "Novvys — Software house",
     description:
-      "Software house sénior en Belo Horizonte. Desarrollo a medida, datos y productos digitales con calidad — experiencia en más de 10 proyectos.",
+      "Software house sénior remota para EE. UU., Europa y Brasil. Desarrollo a medida, datos y productos digitales con calidad — experiencia en más de 10 proyectos.",
   },
   notFound: {
     title: "Página no encontrada",
@@ -46,7 +46,7 @@ export const es: Translations = {
     title: "Su software house para construir el",
     titleHighlight: "futuro.",
     subtitle:
-      "Somos una software house en formación: desarrolladores sénior con experiencia en más de 10 proyectos. Entregamos software a medida, plataformas de datos y productos digitales con expertise técnica y foco en calidad.",
+      "Somos una software house remota de desarrolladores sénior con experiencia en más de 10 proyectos. Trabajamos con equipos en EE. UU., Europa y Brasil en software a medida, datos y productos digitales de alta calidad.",
     ctaPrimary: "Conocer servicios",
     ctaSecondary: "Ver cases",
     highlights: [
@@ -65,13 +65,13 @@ export const es: Translations = {
   },
   definition: {
     title: "¿Qué es Novvys?",
-    body: "Novvys es una software house: una empresa de ingeniería que diseña, construye y evoluciona productos digitales para otros negocios. Con un equipo sénior reducido, entregamos software a medida, datos, nube y mobile de extremo a extremo — del discovery al go-live y la evolución continua.",
+    body: "Novvys es una software house remota: una empresa de ingeniería que diseña, construye y evoluciona productos digitales para equipos en Estados Unidos, Europa y Brasil. Con un equipo sénior reducido, entregamos software a medida, datos, nube y mobile de extremo a extremo — del discovery al go-live y la evolución continua.",
   },
   faq: {
     sectionLabel: "Preguntas frecuentes",
     title: "Dudas comunes sobre Novvys",
     description:
-      "Respuestas directas para quien evalúa contratar una software house sénior en Belo Horizonte o de forma remota en Brasil.",
+      "Respuestas directas para quien evalúa contratar una software house sénior remota — con foco en clientes en Estados Unidos, Europa y Brasil.",
     items: [
       {
         question: "¿Qué hace una software house?",
@@ -94,9 +94,9 @@ export const es: Translations = {
           "Empezamos con discovery y luego proponemos proyecto, sprints/retainer o soporte continuo. El precio es a medida según alcance, integraciones y plazo — sin planes SaaS genéricos. Detalles en /services.md o en joao@novvys.com.",
       },
       {
-        question: "¿Solo atienden en Belo Horizonte?",
+        question: "¿Solo trabajan en Brasil?",
         answer:
-          "Estamos basados en Belo Horizonte (MG) y colaboramos de forma remota en todo Brasil y, cuando el huso horario lo permite, con equipos internacionales. Trabajamos en portugués, inglés y español.",
+          "No. Somos remote-first a nivel mundial, con HQ en Belo Horizonte y foco principal en clientes de Estados Unidos y Europa (también Brasil y LatAm). Planificamos ventanas de overlap con horarios de EE. UU. y Europa. Trabajamos en portugués, inglés y español.",
       },
       {
         question: "¿Cuánto tarda un proyecto típico?",
@@ -222,12 +222,12 @@ export const es: Translations = {
     ariaLabel: "Ponerse en contacto",
   },
   footer: {
-    desc: "Software house en Belo Horizonte con equipo sénior de desarrolladores. Experiencia en más de 10 proyectos y foco en calidad en cada entrega.",
+    desc: "Software house remota con equipo sénior — EE. UU., Europa y Brasil. Experiencia en más de 10 proyectos y foco en calidad en cada entrega.",
     navigation: "Navegación",
     services: "Servicios",
     solutions: "Soluciones",
     contact: "Contacto",
-    location: "Belo Horizonte, Brasil",
+    location: "Remoto worldwide · HQ Belo Horizonte, Brasil",
     copyright: "Novvys Engineering. Todos los derechos reservados.",
     privacy: "Política de Privacidad",
     terms: "Términos de Uso",

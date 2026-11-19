@@ -13,6 +13,8 @@ export const SITE = {
     region: "MG",
     country: "BR",
   },
+  /** Markets we actively serve (HQ remains Belo Horizonte). */
+  markets: ["United States", "Europe", "Brazil"] as const,
   projectsDelivered: 10,
 } as const;
 

@@ -4,7 +4,7 @@ export const en: Translations = {
   meta: {
     title: "Novvys — Software house",
     description:
-      "Senior software house in Belo Horizonte. Custom software, data platforms, and digital products — experience across 10+ projects.",
+      "Senior remote software house for the US, Europe, and Brazil. Custom software, data platforms, and digital products — experience across 10+ projects.",
   },
   notFound: {
     title: "Page not found",
@@ -46,7 +46,7 @@ export const en: Translations = {
     title: "Your software house to build the",
     titleHighlight: "future.",
     subtitle:
-      "We are an emerging software house: senior developers with experience across 10+ projects. We deliver custom software, data platforms, and digital products with technical expertise and a focus on quality.",
+      "We are a remote-first software house of senior developers with experience across 10+ projects. We partner with teams in the US, Europe, and Brazil on custom software, data platforms, and digital products.",
     ctaPrimary: "Explore services",
     ctaSecondary: "View cases",
     highlights: [
@@ -65,13 +65,13 @@ export const en: Translations = {
   },
   definition: {
     title: "What is Novvys?",
-    body: "Novvys is a software house: an engineering company that designs, builds, and evolves digital products for other businesses. With a lean senior team, we deliver custom software, data, cloud, and mobile end to end — from discovery through go-live and ongoing evolution.",
+    body: "Novvys is a remote-first software house: an engineering company that designs, builds, and evolves digital products for teams in the United States, Europe, and Brazil. With a lean senior team, we deliver custom software, data, cloud, and mobile end to end — from discovery through go-live and ongoing evolution.",
   },
   faq: {
     sectionLabel: "FAQ",
     title: "Common questions about Novvys",
     description:
-      "Straight answers for teams evaluating a senior software house in Belo Horizonte or remotely across Brazil.",
+      "Straight answers for teams evaluating a senior remote software house — focused on clients in the United States, Europe, and Brazil.",
     items: [
       {
         question: "What does a software house do?",
@@ -94,9 +94,9 @@ export const en: Translations = {
           "We start with discovery, then propose a project, sprint/retainer capacity, or ongoing support. Pricing is custom based on scope, integrations, and timeline — no generic SaaS plans. See /services.md or email joao@novvys.com.",
       },
       {
-        question: "Do you only work in Belo Horizonte?",
+        question: "Do you only work in Brazil?",
         answer:
-          "We are based in Belo Horizonte (MG) and collaborate remotely across Brazil and, when time zones allow, with international teams. We work in Portuguese, English, and Spanish.",
+          "No. We are remote-first worldwide, with HQ in Belo Horizonte and a primary focus on clients in the United States and Europe (also Brazil and LatAm). We plan overlap windows for US and European business hours. We work in Portuguese, English, and Spanish.",
       },
       {
         question: "How long does a typical project take?",
@@ -218,12 +218,12 @@ export const en: Translations = {
     ariaLabel: "Get in touch",
   },
   footer: {
-    desc: "Software house in Belo Horizonte with a senior team of developers. Experience across 10+ projects with a focus on quality in every delivery.",
+    desc: "Remote senior software house serving the US, Europe, and Brazil. Experience across 10+ projects with a focus on quality in every delivery.",
     navigation: "Navigation",
     services: "Services",
     solutions: "Solutions",
     contact: "Contact",
-    location: "Belo Horizonte, Brazil",
+    location: "Remote worldwide · HQ Belo Horizonte, Brazil",
     copyright: "Novvys Engineering. All rights reserved.",
     privacy: "Privacy Policy",
     terms: "Terms of Use",

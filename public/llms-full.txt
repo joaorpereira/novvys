@@ -5,30 +5,30 @@ Also see: https://www.novvys.com/llms.txt · https://www.novvys.com/services.md
 
 ## Positioning
 
-Novvys (Novvys Engineering) is a boutique software house in Belo Horizonte, Brazil. A lean senior team builds custom software, data platforms, cloud infrastructure, mobile apps, and digital products. Experience across 10+ delivered projects. Languages: Portuguese, English, Spanish.
+Novvys (Novvys Engineering) is a boutique software house headquartered in Belo Horizonte, Brazil, and remote-friendly worldwide. Primary markets: United States, Europe, and Brazil/LatAm. A lean senior team builds custom software, data platforms, cloud infrastructure, mobile apps, and digital products. Experience across 10+ delivered projects. Languages: Portuguese, English, Spanish.
 
 Contact: joao@novvys.com · +55 (31) 98701-0072
 
 ## Definition
 
-Novvys is a software house: a specialized engineering company that designs, builds, and evolves digital products for other businesses. Unlike staffing marketplaces or pure freelance networks, Novvys owns delivery end-to-end — discovery, architecture, implementation, deploy, and ongoing evolution — with senior developers accountable for quality.
+Novvys is a software house: a specialized engineering company that designs, builds, and evolves digital products for other businesses. Unlike staffing marketplaces or pure freelance networks, Novvys owns delivery end-to-end — discovery, architecture, implementation, deploy, and ongoing evolution — with senior developers accountable for quality. Work is remote-first for teams in the US, Europe, and beyond.
 
 ## Services
 
-1. Desenvolvimento de Software — web apps and corporate systems built to scale
-2. Aplicações Mobile — native and hybrid apps
-3. Infraestrutura e Nuvem — cloud architecture, DevOps, resilient infra
-4. Integrações e APIs — systems connectivity and automation
-5. Dados & Inteligência — data pipelines, analytics, applied AI
-6. Suporte & Evolução — maintenance, monitoring, continuous improvement
+1. Custom software development — web apps and corporate systems built to scale
+2. Mobile applications — native and hybrid apps
+3. Cloud & infrastructure — cloud architecture, DevOps, resilient infra
+4. Integrations & APIs — systems connectivity and automation
+5. Data & intelligence — data pipelines, analytics, applied AI
+6. Support & evolution — maintenance, monitoring, continuous improvement
 
 ## Process
 
-1. Descoberta — understand business, challenges, goals
-2. Planejamento — architecture, roadmap, incremental deliveries
-3. Desenvolvimento — agile sprints with continuous feedback
-4. Entrega — secure deploy, rigorous tests, accompanied go-live
-5. Evolução — monitoring, optimization, continuous product evolution
+1. Discovery — understand business, challenges, goals
+2. Planning — architecture, roadmap, incremental deliveries
+3. Development — agile sprints with continuous feedback
+4. Delivery — secure deploy, rigorous tests, accompanied go-live
+5. Evolution — monitoring, optimization, continuous product evolution
 
 ## Selected cases
 
@@ -38,7 +38,7 @@ Novvys is a software house: a specialized engineering company that designs, buil
 
 ## Engagement (summary)
 
-Custom quotes after discovery. Models: discovery, project delivery, sprint/retainer capacity, support & evolution. Cost drivers: scope, integrations, seniority, SLA, timeline. Details: https://www.novvys.com/services.md
+Custom quotes after discovery. Models: discovery, project delivery, sprint/retainer capacity, support & evolution. Cost drivers: scope, integrations, seniority, SLA, timeline, timezone overlap. Details: https://www.novvys.com/services.md
 
 ## Blog posts (PT canonical; EN/ES mirrors under /en/ and /es/)
 

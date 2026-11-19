@@ -83,14 +83,10 @@ const baseGraph = [
       addressCountry: SITE.location.country,
     },
     areaServed: [
-      {
-        "@type": "Country",
-        name: "Brazil",
-      },
-      {
-        "@type": "City",
-        name: SITE.location.city,
-      },
+      { "@type": "Country", name: "United States" },
+      { "@type": "Continent", name: "Europe" },
+      { "@type": "Country", name: "Brazil" },
+      { "@type": "City", name: SITE.location.city },
     ],
     knowsAbout: [
       "Software Development",
@@ -98,6 +94,7 @@ const baseGraph = [
       "Data Engineering",
       "Mobile Applications",
       "DevOps",
+      "Remote Software Delivery",
     ],
     contactPoint: {
       "@type": "ContactPoint",
@@ -105,7 +102,7 @@ const baseGraph = [
       email: SITE.email,
       telephone: SITE.phone,
       availableLanguage: ["Portuguese", "English", "Spanish"],
-      areaServed: "BR",
+      areaServed: ["US", "EU", "BR"],
     },
   },
   {
