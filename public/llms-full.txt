@@ -1,6 +1,6 @@
 # Novvys — full site summary for AI agents
 
-Source: https://www.novvys.com/ · Updated: 2026-11-19
+Source: https://www.novvys.com/ · Updated: 2026-11-21
 Also see: https://www.novvys.com/llms.txt · https://www.novvys.com/services.md
 
 ## Positioning
@@ -42,13 +42,15 @@ Custom quotes after discovery. Models: discovery, project delivery, sprint/retai
 
 ## Blog posts (PT canonical; EN/ES mirrors under /en/ and /es/)
 
-1. Como escolher stack tecnológica para o seu produto (2026-06-15) — Engineering
+1. Quem está por trás das soluções Novvys (2026-11-21) — Company
+   https://www.novvys.com/blog/profissionais-novvys-por-tras-das-solucoes/
+2. Como escolher stack tecnológica para o seu produto (2026-06-15) — Engineering
    https://www.novvys.com/blog/como-escolher-stack-tecnologica-para-seu-produto/
-2. Arquitetura de microsserviços: quando realmente faz sentido adotar (2026-06-08) — Architecture
+3. Arquitetura de microsserviços: quando realmente faz sentido adotar (2026-06-08) — Architecture
    https://www.novvys.com/blog/arquitetura-de-microsservicos-quando-faz-sentido/
-3. Como usar dados e IA para tomar decisões estratégicas no seu negócio (2026-06-01) — Data & AI
+4. Como usar dados e IA para tomar decisões estratégicas no seu negócio (2026-06-01) — Data & AI
    https://www.novvys.com/blog/dados-e-ia-para-decisoes-estrategicas/
-4. DevOps e cultura de entrega contínua: da teoria à prática (2026-05-22) — DevOps
+5. DevOps e cultura de entrega contínua: da teoria à prática (2026-05-22) — DevOps
    https://www.novvys.com/blog/devops-e-cultura-de-entrega-continua/
 
 ## Locale URLs

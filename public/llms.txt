@@ -34,6 +34,7 @@ Portuguese (default site), English, Spanish — mirrors at `/`, `/en/`, `/es/`.
 
 ## Selected articles
 
+- [The people behind Novvys solutions](https://www.novvys.com/blog/profissionais-novvys-por-tras-das-solucoes/)
 - [How to choose a tech stack for your product](https://www.novvys.com/blog/como-escolher-stack-tecnologica-para-seu-produto/)
 - [When microservices actually make sense](https://www.novvys.com/blog/arquitetura-de-microsservicos-quando-faz-sentido/)
 - [Data and AI for strategic decisions](https://www.novvys.com/blog/dados-e-ia-para-decisoes-estrategicas/)
