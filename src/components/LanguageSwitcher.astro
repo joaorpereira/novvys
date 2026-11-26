@@ -1,7 +1,8 @@
 ---
 import type { Locale } from "../i18n/config";
-import { locales, localeLabels, getLocalePath } from "../i18n/config";
+import { locales, localeLabels } from "../i18n/config";
 import { useTranslations } from "../i18n";
+import { getAlternateUrls } from "../utils/seo";
 
 interface Props {
   locale: Locale;
@@ -9,6 +10,7 @@ interface Props {
 
 const { locale } = Astro.props;
 const t = useTranslations(locale);
+const alternateUrls = getAlternateUrls(Astro.url.pathname);
 ---
 
 <div class="lang-switcher">
@@ -33,7 +35,7 @@ const t = useTranslations(locale);
       locales.map((loc) => (
         <li role="none">
           <a
-            href={getLocalePath(loc)}
+            href={alternateUrls[loc]}
             class:list={["lang-option", { "lang-option--active": loc === locale }]}
             role="menuitem"
             hreflang={loc}
