@@ -109,6 +109,10 @@ export interface Translations {
     serviceLinks: string[];
     solutionLinks: string[];
   };
+  whatsapp: {
+    ariaLabel: string;
+    message: string;
+  };
   blog: {
     sectionLabel: string;
     title: string;

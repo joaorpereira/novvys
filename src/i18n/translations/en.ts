@@ -247,6 +247,10 @@ export const en: Translations = {
       "Industry",
     ],
   },
+  whatsapp: {
+    ariaLabel: "Chat on WhatsApp",
+    message: "Hi! I came from the Novvys website and I would like to know more about your services.",
+  },
   blog: {
     sectionLabel: "Content & Insights",
     title: "Novvys Blog",

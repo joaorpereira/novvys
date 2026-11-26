@@ -7,6 +7,7 @@ import { META_CONTENT_SECURITY_POLICY } from "../config/security-headers";
 import { absoluteUrl, withBase } from "../utils/urls";
 import { getAlternateUrls } from "../utils/seo";
 import type { FaqItem } from "../lib/faq";
+import WhatsAppButton from "../components/WhatsAppButton.astro";
 import "../styles/global.css";
 
 interface BlogPostSeo {
@@ -331,6 +332,7 @@ const structuredData = includeCanonical ? buildStructuredData() : null;
   <body>
     <a href="#main-content" class="skip-link">{t.a11y.skipToContent}</a>
     <slot />
+    <WhatsAppButton locale={locale} />
     <script>
       import "../scripts/init.ts";
     </script>
