@@ -58,7 +58,7 @@ Juntos cubren el ciclo que la mayoría de productos digitales necesita: **constr
 
 ## ¿Quieres hablar con el equipo?
 
-Si necesitas una software house remota para producto, datos o ambos, escríbenos: [joao@novvys.com](mailto:joao@novvys.com) o mira cómo funciona el engagement en [services.md](/services.md).
+Si necesitas una software house remota para producto, datos o ambos, escríbenos por [WhatsApp](https://wa.me/5531987010072) o mira cómo funciona el engagement en [services.md](/services.md).
 
 - João: [linkedin.com/in/joaorpereira](https://www.linkedin.com/in/joaorpereira/)
 - Vittor: [linkedin.com/in/vittor-pereira-01058b150](https://www.linkedin.com/in/vittor-pereira-01058b150/)

@@ -5,7 +5,6 @@ export const SITE = {
   legalName: "Novvys Engineering",
   tagline: "Software House",
   url: DEPLOY_SITE,
-  email: "joao@novvys.com",
   phone: "+5531987010072",
   twitterHandle: "@novvys",
   location: {

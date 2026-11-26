@@ -58,7 +58,7 @@ Juntos, cobrem o ciclo que a maioria dos produtos digitais precisa: **construir 
 
 ## Quer falar com o time?
 
-Se você precisa de uma software house remota para produto, dados ou os dois, fale conosco: [joao@novvys.com](mailto:joao@novvys.com) ou veja como funciona o engajamento em [services.md](/services.md).
+Se você precisa de uma software house remota para produto, dados ou os dois, fale conosco pelo [WhatsApp](https://wa.me/5531987010072) ou veja como funciona o engajamento em [services.md](/services.md).
 
 - João: [linkedin.com/in/joaorpereira](https://www.linkedin.com/in/joaorpereira/)
 - Vittor: [linkedin.com/in/vittor-pereira-01058b150](https://www.linkedin.com/in/vittor-pereira-01058b150/)

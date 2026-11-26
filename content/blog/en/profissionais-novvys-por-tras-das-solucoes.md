@@ -58,7 +58,7 @@ Together they cover the cycle most digital products need: **build the experience
 
 ## Want to talk to the team?
 
-If you need a remote software house for product, data, or both, reach out: [joao@novvys.com](mailto:joao@novvys.com) or see how engagement works in [services.md](/services.md).
+If you need a remote software house for product, data, or both, reach out on [WhatsApp](https://wa.me/5531987010072) or see how engagement works in [services.md](/services.md).
 
 - João: [linkedin.com/in/joaorpereira](https://www.linkedin.com/in/joaorpereira/)
 - Vittor: [linkedin.com/in/vittor-pereira-01058b150](https://www.linkedin.com/in/vittor-pereira-01058b150/)

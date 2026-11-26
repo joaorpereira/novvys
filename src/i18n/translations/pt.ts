@@ -91,7 +91,7 @@ export const pt: Translations = {
       {
         question: "Como funciona o engajamento e o preço?",
         answer:
-          "Começamos com discovery, depois propomos projeto, sprints/retainer ou suporte contínuo. O preço é sob medida conforme escopo, integrações e prazo — sem planos SaaS genéricos. Detalhes em /services.md e pelo contato joao@novvys.com.",
+          "Começamos com discovery, depois propomos projeto, sprints/retainer ou suporte contínuo. O preço é sob medida conforme escopo, integrações e prazo — sem planos SaaS genéricos. Detalhes em /services.md ou falando com a gente pelo WhatsApp.",
       },
       {
         question: "Vocês trabalham só no Brasil?",

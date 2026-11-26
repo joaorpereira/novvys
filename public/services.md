@@ -52,7 +52,7 @@ We share a written proposal with assumptions, milestones, and commercial options
 
 ## How to start
 
-1. Email **joao@novvys.com** or call **+55 (31) 98701-0072**
+1. Message us on WhatsApp: **+55 (31) 98701-0072** (https://wa.me/5531987010072)
 2. Share context: product goal, current stack, constraints, target date, and preferred overlap hours
 3. We run discovery (or a scoped kickoff) and return a proposal
 

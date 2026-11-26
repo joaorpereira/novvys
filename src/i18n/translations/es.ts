@@ -91,7 +91,7 @@ export const es: Translations = {
       {
         question: "¿Cómo funcionan el engagement y el precio?",
         answer:
-          "Empezamos con discovery y luego proponemos proyecto, sprints/retainer o soporte continuo. El precio es a medida según alcance, integraciones y plazo — sin planes SaaS genéricos. Detalles en /services.md o en joao@novvys.com.",
+          "Empezamos con discovery y luego proponemos proyecto, sprints/retainer o soporte continuo. El precio es a medida según alcance, integraciones y plazo — sin planes SaaS genéricos. Detalles en /services.md o hablando con nosotros por WhatsApp.",
       },
       {
         question: "¿Solo trabajan en Brasil?",

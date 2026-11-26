@@ -3,6 +3,7 @@ import type { Locale } from "../i18n/config";
 import { getLocalePath } from "../i18n/config";
 import { getNavLinks, useTranslations } from "../i18n";
 import { withBase } from "../utils/urls";
+import { getWhatsAppUrl } from "../utils/whatsapp";
 import LanguageSwitcher from "./LanguageSwitcher.astro";
 
 interface Props {
@@ -14,6 +15,7 @@ const t = useTranslations(locale);
 const navLinks = getNavLinks(t, locale);
 const homePath = getLocalePath(locale);
 const faviconUrl = withBase("favicon.svg");
+const waHref = getWhatsAppUrl(t.whatsapp.message);
 ---
 
 <header class="header" id="header">
@@ -37,7 +39,12 @@ const faviconUrl = withBase("favicon.svg");
     <nav class="nav-desktop" aria-label={t.header.navAria}>
       {
         navLinks.map((link) => (
-          <a href={link.href} class="nav-link">
+          <a
+            href={link.href}
+            class="nav-link"
+            target={link.external ? "_blank" : undefined}
+            rel={link.external ? "noopener noreferrer" : undefined}
+          >
             {link.label}
           </a>
         ))
@@ -45,7 +52,7 @@ const faviconUrl = withBase("favicon.svg");
     </nav>
 
     <div class="header-actions">
-      <a href="#contato" class="btn-outline header-cta">{t.nav.cta}</a>
+      <a href={waHref} target="_blank" rel="noopener noreferrer" class="btn-outline header-cta">{t.nav.cta}</a>
       <LanguageSwitcher locale={locale} />
 
       <button
@@ -77,12 +84,17 @@ const faviconUrl = withBase("favicon.svg");
     <nav class="container nav-mobile-inner" aria-label={t.header.mobileNavAria}>
       {
         navLinks.map((link) => (
-          <a href={link.href} class="nav-mobile-link">
+          <a
+            href={link.href}
+            class="nav-mobile-link"
+            target={link.external ? "_blank" : undefined}
+            rel={link.external ? "noopener noreferrer" : undefined}
+          >
             {link.label}
           </a>
         ))
       }
-      <a href="#contato" class="btn-primary nav-mobile-cta">{t.nav.cta}</a>
+      <a href={waHref} target="_blank" rel="noopener noreferrer" class="btn-primary nav-mobile-cta">{t.nav.cta}</a>
     </nav>
   </div>
 </header>

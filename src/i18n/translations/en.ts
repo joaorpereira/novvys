@@ -91,7 +91,7 @@ export const en: Translations = {
       {
         question: "How do engagement and pricing work?",
         answer:
-          "We start with discovery, then propose a project, sprint/retainer capacity, or ongoing support. Pricing is custom based on scope, integrations, and timeline — no generic SaaS plans. See /services.md or email joao@novvys.com.",
+          "We start with discovery, then propose a project, sprint/retainer capacity, or ongoing support. Pricing is custom based on scope, integrations, and timeline — no generic SaaS plans. See /services.md or reach out to us on WhatsApp.",
       },
       {
         question: "Do you only work in Brazil?",

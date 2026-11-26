@@ -1,6 +1,7 @@
 import type { Locale } from "./config";
 import { getLocalePath } from "./config";
 import type { Translations } from "./types";
+import { getWhatsAppUrl } from "../utils/whatsapp";
 import { pt } from "./translations/pt";
 import { en } from "./translations/en";
 import { es } from "./translations/es";
@@ -21,9 +22,9 @@ export function getBlogPostPath(locale: Locale, slug: string): string {
 
 export function getNavLinks(t: Translations, locale: Locale) {
   return [
-    { label: t.nav.services, href: `${getLocalePath(locale)}#servicos` },
-    { label: t.nav.cases, href: `${getLocalePath(locale)}#cases` },
-    { label: t.nav.contact, href: `${getLocalePath(locale)}#contato` },
-    { label: t.nav.blog, href: getBlogPath(locale) },
+    { label: t.nav.services, href: `${getLocalePath(locale)}#servicos`, external: false },
+    { label: t.nav.cases, href: `${getLocalePath(locale)}#cases`, external: false },
+    { label: t.nav.contact, href: getWhatsAppUrl(t.whatsapp.message), external: true },
+    { label: t.nav.blog, href: getBlogPath(locale), external: false },
   ];
 }
