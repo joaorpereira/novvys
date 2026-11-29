@@ -1,0 +1,420 @@
+---
+/**
+ * Landing page da campanha Google Ads (somente PT): /desenvolvimento-de-software/
+ * Âncoras usadas pelos sitelinks do Terraform: #servicos, #cases, #processo, #contato.
+ * Regras de conteúdo: sem preço, prazo, disponibilidade ou resultado não confirmado;
+ * sem escritório local nas cidades da campanha; experiência atribuída com cuidado.
+ */
+import Layout from "../layouts/Layout.astro";
+import Header from "./Header.astro";
+import Footer from "./Footer.astro";
+import Process from "./Process.astro";
+import CTA from "./CTA.astro";
+import Icon from "./Icon.astro";
+import Backdrop from "./Backdrop.astro";
+import { useTranslations } from "../i18n";
+import { getWhatsAppUrl } from "../utils/whatsapp";
+
+const locale = "pt" as const;
+const t = useTranslations(locale);
+const waHref = getWhatsAppUrl(t.whatsapp.message);
+
+const page = {
+  title: "Desenvolvimento de software sob medida e integrações | Novvys",
+  description:
+    "Software sob medida, APIs e integrações para empresas. Time sênior e remoto da Novvys, com sede em Belo Horizonte. Fale com o João pelo WhatsApp.",
+};
+
+const services = [
+  {
+    icon: "code",
+    title: "Software sob medida",
+    description:
+      "Aplicações web e sistemas internos desenhados para o processo da sua empresa, com arquitetura pensada para evoluir.",
+  },
+  {
+    icon: "api",
+    title: "Integrações e APIs",
+    description:
+      "Conectamos os sistemas que você já usa e criamos APIs para automatizar fluxos e reduzir trabalho manual entre ferramentas.",
+  },
+  {
+    icon: "data",
+    title: "Dados e relatórios",
+    description:
+      "Pipelines e bases de dados confiáveis para que relatórios e decisões partam de informação consistente.",
+  },
+  {
+    icon: "cloud",
+    title: "Nuvem e infraestrutura",
+    description: "Deploy, infraestrutura em nuvem e práticas de DevOps para colocar e manter o sistema no ar.",
+  },
+  {
+    icon: "support",
+    title: "Suporte e evolução",
+    description: "Manutenção, monitoramento e novas funcionalidades depois do go-live, com o mesmo time.",
+  },
+] as const;
+
+const people = [
+  {
+    name: "João Paulo Rodrigues Pereira",
+    role: "Fundador · produto, software e entrega",
+    description:
+      "Lidera engenharia de software e produto: discovery, arquitetura e implementação de aplicações web, APIs e produtos digitais.",
+    url: "https://www.linkedin.com/in/joaorpereira/",
+  },
+  {
+    name: "Vittor Pereira",
+    role: "Dados e plataformas",
+    description:
+      "Engenheiro de Controle e Automação pela UFMG, com experiência em plataformas de dados em empresas globais, como a Epidemic Sound.",
+    url: "https://www.linkedin.com/in/vittor-pereira-01058b150/",
+  },
+] as const;
+
+const cases = t.cases.items;
+---
+
+<Layout
+  locale={locale}
+  title={page.title}
+  description={page.description}
+  canonicalPath="/desenvolvimento-de-software/"
+>
+  <Header locale={locale} />
+  <main id="main-content" tabindex="-1" aria-label={t.a11y.mainContent}>
+    <section class="sd-hero" aria-labelledby="sd-hero-title">
+      <Backdrop variant="hero" />
+      <div class="container sd-hero-inner">
+        <p class="sd-badge">
+          <span class="sd-badge-dot" aria-hidden="true"></span>
+          Software sob medida · Integrações
+        </p>
+        <h1 class="sd-title" id="sd-hero-title">
+          Desenvolvimento de software
+          <span class="sd-highlight">sob medida para empresas.</span>
+        </h1>
+        <p class="sd-subtitle">
+          A Novvys é uma software house remota, com sede em Belo Horizonte. Nosso time sênior projeta,
+          constrói e evolui sistemas web, APIs e integrações entre as ferramentas que a sua empresa já usa —
+          com atendimento remoto, conversando direto com quem desenvolve.
+        </p>
+        <div class="sd-buttons">
+          <a data-whatsapp href={waHref} class="btn-primary sd-btn-primary">
+            Falar com João no WhatsApp
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+              <path d="M3 8H13M13 8L9 4M13 8L9 12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </a>
+          <a href="#servicos" class="btn-outline">Ver serviços</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="sd-services" id="servicos" aria-labelledby="sd-services-title">
+      <div class="container">
+        <div class="sd-section-head reveal">
+          <span class="section-label">Serviços</span>
+          <h2 class="sd-h2 sd-h2--dark" id="sd-services-title">Do sistema novo à integração que faltava</h2>
+          <p class="sd-lead sd-lead--dark">
+            Começamos entendendo o problema de negócio e propomos o escopo antes de escrever código.
+            Stack escolhida pelo problema — principalmente TypeScript, React, Node.js, Python, PostgreSQL e AWS.
+          </p>
+        </div>
+        <div class="sd-services-grid">
+          {
+            services.map((service, index) => (
+              <article class="sd-card reveal" style={`--reveal-delay: ${index * 80}ms`}>
+                <div class="sd-card-icon" aria-hidden="true">
+                  <Icon name={service.icon} size={28} />
+                </div>
+                <h3 class="sd-card-title">{service.title}</h3>
+                <p class="sd-card-desc">{service.description}</p>
+              </article>
+            ))
+          }
+        </div>
+      </div>
+    </section>
+
+    <section class="sd-cases" id="cases" aria-labelledby="sd-cases-title">
+      <div class="container">
+        <div class="sd-section-head reveal">
+          <span class="section-label">Experiência</span>
+          <h2 class="sd-h2" id="sd-cases-title">Produtos em que o time trabalhou</h2>
+          <p class="sd-lead">
+            Projetos públicos com participação de profissionais da Novvys. Cada produto pertence à respectiva
+            empresa; os links levam aos sites oficiais.
+          </p>
+        </div>
+        <ul class="sd-cases-grid" role="list">
+          {
+            cases.map((item, index) => (
+              <li class="sd-case reveal" style={`--reveal-delay: ${index * 100}ms`}>
+                <span class="sd-case-tag">{item.tag}</span>
+                <h3 class="sd-case-title">{item.title}</h3>
+                <p class="sd-case-desc">{item.description}</p>
+                <a href={item.url} class="sd-case-link" target="_blank" rel="noopener noreferrer">
+                  Visitar site
+                  <span class="sr-only"> de {item.title} (abre em nova aba)</span>
+                </a>
+              </li>
+            ))
+          }
+        </ul>
+
+        <div class="sd-people">
+          <h3 class="sd-people-title reveal">Quem conversa com você</h3>
+          <ul class="sd-people-grid" role="list">
+            {
+              people.map((person) => (
+                <li class="sd-person reveal">
+                  <p class="sd-person-name">{person.name}</p>
+                  <p class="sd-person-role">{person.role}</p>
+                  <p class="sd-person-desc">{person.description}</p>
+                  <a href={person.url} target="_blank" rel="noopener noreferrer" class="sd-case-link">
+                    LinkedIn<span class="sr-only"> de {person.name} (abre em nova aba)</span>
+                  </a>
+                </li>
+              ))
+            }
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <Process locale={locale} />
+    <CTA locale={locale} />
+  </main>
+  <Footer locale={locale} />
+</Layout>
+
+<style>
+  .sd-hero {
+    position: relative;
+    padding: 9rem 0 5rem;
+    background: var(--bg-primary);
+    overflow-x: clip;
+  }
+
+  .sd-hero-inner {
+    position: relative;
+    z-index: 2;
+    max-width: 820px;
+  }
+
+  .sd-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.5rem 1rem;
+    margin-bottom: 1.75rem;
+    border-radius: 999px;
+    border: 1px solid rgba(37, 99, 235, 0.35);
+    background: rgba(37, 99, 235, 0.08);
+    font-size: 0.6875rem;
+    font-weight: 600;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: #60a5fa;
+  }
+
+  .sd-badge-dot {
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: #2563eb;
+    box-shadow: 0 0 8px #2563eb;
+  }
+
+  .sd-title {
+    font-size: clamp(2.25rem, 5vw, 3.5rem);
+    font-weight: 800;
+    line-height: 1.08;
+    letter-spacing: -0.03em;
+    margin-bottom: 1.5rem;
+  }
+
+  .sd-highlight {
+    display: block;
+    background: linear-gradient(135deg, #60a5fa 0%, #2563eb 50%, #1d4ed8 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  .sd-subtitle {
+    font-size: clamp(1rem, 1.8vw, 1.125rem);
+    line-height: 1.75;
+    color: #94a3b8;
+    margin-bottom: 2rem;
+    max-width: 640px;
+  }
+
+  .sd-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+  }
+
+  .sd-btn-primary {
+    box-shadow: 0 4px 24px rgba(37, 99, 235, 0.4);
+  }
+
+  .sd-services {
+    background: var(--bg-light);
+    color: #07111f;
+    padding: 6rem 0;
+  }
+
+  .sd-section-head {
+    max-width: 640px;
+    margin-bottom: 3rem;
+  }
+
+  .sd-h2 {
+    font-size: clamp(1.75rem, 4vw, 2.5rem);
+    font-weight: 800;
+    line-height: 1.15;
+    letter-spacing: -0.02em;
+    margin-bottom: 1rem;
+  }
+
+  .sd-h2--dark {
+    color: #07111f;
+  }
+
+  .sd-lead {
+    font-size: 1rem;
+    line-height: 1.7;
+    color: #94a3b8;
+  }
+
+  .sd-lead--dark {
+    color: #475569;
+  }
+
+  .sd-services-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+
+  .sd-card {
+    background: #ffffff;
+    border: 1px solid rgba(7, 17, 31, 0.08);
+    border-radius: 1rem;
+    padding: 2rem;
+  }
+
+  .sd-card-icon {
+    color: #2563eb;
+    margin-bottom: 1.25rem;
+  }
+
+  .sd-card-title {
+    font-size: 1.0625rem;
+    font-weight: 700;
+    margin-bottom: 0.75rem;
+  }
+
+  .sd-card-desc {
+    font-size: 0.9375rem;
+    line-height: 1.6;
+    color: #475569;
+  }
+
+  .sd-cases {
+    background: var(--bg-primary);
+    padding: 6rem 0;
+  }
+
+  .sd-cases-grid,
+  .sd-people-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+
+  .sd-case,
+  .sd-person {
+    display: flex;
+    flex-direction: column;
+    gap: 0.625rem;
+    padding: 1.75rem;
+    border-radius: 1rem;
+    background: var(--bg-secondary);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+  }
+
+  .sd-case-tag {
+    align-self: flex-start;
+    font-size: 0.6875rem;
+    font-weight: 600;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: #60a5fa;
+  }
+
+  .sd-case-title,
+  .sd-person-name {
+    font-size: 1.125rem;
+    font-weight: 700;
+    color: #ffffff;
+  }
+
+  .sd-case-desc,
+  .sd-person-desc {
+    font-size: 0.9375rem;
+    line-height: 1.6;
+    color: #94a3b8;
+    flex: 1;
+  }
+
+  .sd-person-role {
+    font-size: 0.8125rem;
+    color: #60a5fa;
+  }
+
+  .sd-case-link {
+    align-self: flex-start;
+    font-size: 0.875rem;
+    font-weight: 600;
+    color: #93c5fd;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+
+  .sd-case-link:focus-visible {
+    outline: 2px solid #93c5fd;
+    outline-offset: 3px;
+  }
+
+  .sd-people {
+    margin-top: 4rem;
+  }
+
+  .sd-people-title {
+    font-size: 1.25rem;
+    font-weight: 700;
+    margin-bottom: 1.5rem;
+  }
+
+  @media (min-width: 640px) {
+    .sd-services-grid,
+    .sd-people-grid {
+      grid-template-columns: repeat(2, 1fr);
+    }
+  }
+
+  @media (min-width: 1024px) {
+    .sd-services-grid,
+    .sd-cases-grid {
+      grid-template-columns: repeat(3, 1fr);
+    }
+  }
+</style>

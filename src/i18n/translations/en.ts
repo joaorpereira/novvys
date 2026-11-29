@@ -249,7 +249,15 @@ export const en: Translations = {
   },
   whatsapp: {
     ariaLabel: "Chat on WhatsApp",
-    message: "Hi! I came from the Novvys website and I would like to know more about your services.",
+    message: "Hi João, I came from the Novvys website and would like to talk about a project.",
+  },
+  consent: {
+    ariaLabel: "Cookie consent",
+    title: "Ad measurement",
+    body: "With your permission, we use Google Ads to measure whether an ad led to a WhatsApp click. This stores ad identifiers in this browser; we do not use it to personalize ads. You can change your choice anytime under “Cookie preferences” in the footer.",
+    accept: "Allow measurement",
+    reject: "Decline",
+    manage: "Cookie preferences",
   },
   blog: {
     sectionLabel: "Content & Insights",

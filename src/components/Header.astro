@@ -42,8 +42,9 @@ const waHref = getWhatsAppUrl(t.whatsapp.message);
           <a
             href={link.href}
             class="nav-link"
-            target={link.external ? "_blank" : undefined}
-            rel={link.external ? "noopener noreferrer" : undefined}
+            data-whatsapp={link.whatsapp ? "" : undefined}
+            target={link.external && !link.whatsapp ? "_blank" : undefined}
+            rel={link.external && !link.whatsapp ? "noopener noreferrer" : undefined}
           >
             {link.label}
           </a>
@@ -52,7 +53,7 @@ const waHref = getWhatsAppUrl(t.whatsapp.message);
     </nav>
 
     <div class="header-actions">
-      <a href={waHref} target="_blank" rel="noopener noreferrer" class="btn-outline header-cta">{t.nav.cta}</a>
+      <a data-whatsapp href={waHref} class="btn-outline header-cta">{t.nav.cta}</a>
       <LanguageSwitcher locale={locale} />
 
       <button
@@ -87,14 +88,15 @@ const waHref = getWhatsAppUrl(t.whatsapp.message);
           <a
             href={link.href}
             class="nav-mobile-link"
-            target={link.external ? "_blank" : undefined}
-            rel={link.external ? "noopener noreferrer" : undefined}
+            data-whatsapp={link.whatsapp ? "" : undefined}
+            target={link.external && !link.whatsapp ? "_blank" : undefined}
+            rel={link.external && !link.whatsapp ? "noopener noreferrer" : undefined}
           >
             {link.label}
           </a>
         ))
       }
-      <a href={waHref} target="_blank" rel="noopener noreferrer" class="btn-primary nav-mobile-cta">{t.nav.cta}</a>
+      <a data-whatsapp href={waHref} class="btn-primary nav-mobile-cta">{t.nav.cta}</a>
     </nav>
   </div>
 </header>

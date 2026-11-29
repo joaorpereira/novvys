@@ -45,6 +45,27 @@ else
   echo "             Add APEX_DOMAIN, WWW_DOMAIN, ACM_CERTIFICATE_ARN to .env and redeploy."
 fi
 
+# POST /api/lead: segredos só de servidor, lidos do .env (fora do Git).
+# Se não vierem no .env, o CloudFormation mantém os valores já gravados na stack.
+if [[ -n "${NOVVYS_KV_REST_API_URL:-}" ]]; then
+  CF_PARAMS="${CF_PARAMS} KvRestApiUrl=${NOVVYS_KV_REST_API_URL}"
+fi
+if [[ -n "${NOVVYS_KV_REST_API_TOKEN:-}" ]]; then
+  CF_PARAMS="${CF_PARAMS} KvRestApiToken=${NOVVYS_KV_REST_API_TOKEN}"
+fi
+if [[ -n "${NOVVYS_ORIGIN_VERIFY:-}" ]]; then
+  CF_PARAMS="${CF_PARAMS} OriginVerifySecret=${NOVVYS_ORIGIN_VERIFY}"
+else
+  HAS_ORIGIN_SECRET="$(aws cloudformation describe-stacks \
+    --stack-name "$STACK_NAME" --region "$REGION" --profile "$AWS_PROFILE" \
+    --query "length(Stacks[0].Parameters[?ParameterKey=='OriginVerifySecret'])" \
+    --output text 2>/dev/null || echo 0)"
+  if [[ "$HAS_ORIGIN_SECRET" != "1" ]]; then
+    echo "    Generating OriginVerifySecret (stored only in the stack; set NOVVYS_ORIGIN_VERIFY in .env to rotate)"
+    CF_PARAMS="${CF_PARAMS} OriginVerifySecret=$(openssl rand -hex 32)"
+  fi
+fi
+
 aws cloudformation deploy \
   --template-file cloudformation.yaml \
   --stack-name "$STACK_NAME" \
@@ -65,6 +86,25 @@ DISTRIBUTION_ID="$(aws cloudformation describe-stacks \
   --profile "$AWS_PROFILE" \
   --query "Stacks[0].Outputs[?OutputKey=='DistributionId'].OutputValue" \
   --output text)"
+LEAD_FUNCTION="$(aws cloudformation describe-stacks \
+  --stack-name "$STACK_NAME" \
+  --region "$REGION" \
+  --profile "$AWS_PROFILE" \
+  --query "Stacks[0].Outputs[?OutputKey=='LeadFunctionName'].OutputValue" \
+  --output text)"
+
+echo "==> Publishing POST /api/lead code to Lambda ${LEAD_FUNCTION}"
+LEAD_ZIP="$(mktemp -d)/lead.zip"
+(cd server/lead && zip -q -j "$LEAD_ZIP" index.mjs)
+aws lambda update-function-code \
+  --function-name "$LEAD_FUNCTION" \
+  --zip-file "fileb://${LEAD_ZIP}" \
+  --region "$REGION" \
+  --profile "$AWS_PROFILE" \
+  --query 'LastModified' \
+  --output text
+aws lambda wait function-updated --function-name "$LEAD_FUNCTION" --region "$REGION" --profile "$AWS_PROFILE"
+
 if [[ -n "${SITE_URL:-}" ]]; then
   :
 elif [[ -n "${WWW_DOMAIN:-}" ]]; then
@@ -117,6 +157,8 @@ aws s3 sync dist/ "s3://${BUCKET_NAME}/" \
   --exclude "llms.txt" \
   --exclude "llms-full.txt" \
   --exclude "services.md" \
+  --exclude "whatsapp.js" \
+  --exclude "novvys-tracking.js" \
   --region "$REGION" \
   --profile "$AWS_PROFILE"
 
@@ -131,6 +173,8 @@ aws s3 sync dist/ "s3://${BUCKET_NAME}/" \
   --include "llms.txt" \
   --include "llms-full.txt" \
   --include "services.md" \
+  --include "whatsapp.js" \
+  --include "novvys-tracking.js" \
   --region "$REGION" \
   --profile "$AWS_PROFILE"
 

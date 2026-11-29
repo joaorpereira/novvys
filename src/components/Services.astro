@@ -42,9 +42,8 @@ const waHref = getWhatsAppUrl(t.whatsapp.message);
             <h3 class="service-title">{service.title}</h3>
             <p class="service-desc">{service.description}</p>
             <a
+              data-whatsapp
               href={waHref}
-              target="_blank"
-              rel="noopener noreferrer"
               class="service-link"
               aria-label={`${t.services.learnMore} ${service.title}`}
             >

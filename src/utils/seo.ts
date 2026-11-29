@@ -23,8 +23,19 @@ export function toLocalePath(defaultPath: string, locale: Locale): string {
   return ensureTrailingSlash(`/${locale}${normalized}`);
 }
 
+/** Pages published only in Portuguese (e.g. Google Ads landing pages). */
+export const PT_ONLY_PATHS = new Set(["/desenvolvimento-de-software/"]);
+
+/** Whether the page has EN/ES counterparts (controls hreflang and the language switcher). */
+export function hasTranslations(path: string): boolean {
+  return !PT_ONLY_PATHS.has(toDefaultLocalePath(path));
+}
+
 export function getAlternateUrls(canonicalPath: string): Record<Locale, string> {
   const base = toDefaultLocalePath(canonicalPath);
+  if (PT_ONLY_PATHS.has(base)) {
+    return { pt: base, en: toLocalePath("/", "en"), es: toLocalePath("/", "es") };
+  }
   return {
     pt: toLocalePath(base, "pt"),
     en: toLocalePath(base, "en"),

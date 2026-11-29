@@ -5,9 +5,10 @@ import { useTranslations } from "../i18n";
 import { SITE, localeOgLocale } from "../config/site";
 import { META_CONTENT_SECURITY_POLICY } from "../config/security-headers";
 import { absoluteUrl, withBase } from "../utils/urls";
-import { getAlternateUrls } from "../utils/seo";
+import { getAlternateUrls, hasTranslations } from "../utils/seo";
 import type { FaqItem } from "../lib/faq";
 import WhatsAppButton from "../components/WhatsAppButton.astro";
+import ConsentBanner from "../components/ConsentBanner.astro";
 import "../styles/global.css";
 
 interface BlogPostSeo {
@@ -39,6 +40,8 @@ interface Props {
   title?: string;
   description?: string;
   faqs?: FaqItem[];
+  /** Canonical path for standalone pages (e.g. "/desenvolvimento-de-software/"). */
+  canonicalPath?: string;
 }
 
 const {
@@ -49,6 +52,7 @@ const {
   title,
   description,
   faqs = [],
+  canonicalPath,
 } = Astro.props;
 const t = useTranslations(locale);
 const lang = localeHtmlLang[locale];
@@ -59,11 +63,13 @@ const faviconUrl = withBase("favicon.svg");
 
 const pageTitle = title ?? pageSeo?.title ?? t.meta.title;
 const pageDescription = description ?? pageSeo?.description ?? t.meta.description;
-const canonicalUrl = pageSeo?.canonicalPath
-  ? absoluteUrl(pageSeo.canonicalPath)
-  : absoluteUrl(getLocalePath(locale));
-const alternateUrls = getAlternateUrls(pageSeo?.canonicalPath ?? getLocalePath(locale));
+const pagePath = pageSeo?.canonicalPath ?? canonicalPath ?? getLocalePath(locale);
+const canonicalUrl = absoluteUrl(pagePath);
+const alternateUrls = getAlternateUrls(pagePath);
 const ogType = pageSeo?.type === "article" ? "article" : "website";
+const showHreflang = includeCanonical && hasTranslations(pagePath);
+const t_wa = t.whatsapp.message;
+const waNumber = SITE.phone.replace(/\D/g, "");
 
 const baseGraph = [
   {
@@ -265,7 +271,7 @@ const structuredData = includeCanonical ? buildStructuredData() : null;
     {includeCanonical && <link rel="canonical" href={canonicalUrl} />}
 
     {
-      includeCanonical &&
+      showHreflang &&
         locales.map((loc) => (
           <link
             rel="alternate"
@@ -275,7 +281,7 @@ const structuredData = includeCanonical ? buildStructuredData() : null;
         ))
     }
     {
-      includeCanonical && (
+      showHreflang && (
         <link
           rel="alternate"
           hreflang="x-default"
@@ -323,6 +329,10 @@ const structuredData = includeCanonical ? buildStructuredData() : null;
 
     <title>{pageTitle}</title>
 
+    <!-- Tracking WhatsApp/Google Ads: uma vez, antes de qualquer outro script. Não duplicar com GTM. -->
+    <script is:inline src={withBase("novvys-tracking.js")} data-number={waNumber} data-message={t_wa}></script>
+    <script is:inline src={withBase("whatsapp.js")} defer></script>
+
     {structuredData && (
       <script type="application/ld+json" set:html={JSON.stringify(structuredData)} />
     )}
@@ -331,6 +341,7 @@ const structuredData = includeCanonical ? buildStructuredData() : null;
     <a href="#main-content" class="skip-link">{t.a11y.skipToContent}</a>
     <slot />
     <WhatsAppButton locale={locale} />
+    <ConsentBanner locale={locale} />
     <script>
       import "../scripts/init.ts";
     </script>

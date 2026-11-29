@@ -113,6 +113,14 @@ export interface Translations {
     ariaLabel: string;
     message: string;
   };
+  consent: {
+    ariaLabel: string;
+    title: string;
+    body: string;
+    accept: string;
+    reject: string;
+    manage: string;
+  };
   blog: {
     sectionLabel: string;
     title: string;

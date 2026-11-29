@@ -9,7 +9,11 @@ const { content } = Astro.props;
 
 marked.setOptions({ gfm: true, breaks: false });
 
-const html = marked.parse(content) as string;
+// Links de WhatsApp no Markdown passam pelo fluxo instrumentado (/whatsapp.js).
+const html = (marked.parse(content) as string).replace(
+  /<a href="https:\/\/wa\.me\//g,
+  '<a data-whatsapp href="https://wa.me/',
+);
 ---
 
 <div class="blog-content" set:html={html} />

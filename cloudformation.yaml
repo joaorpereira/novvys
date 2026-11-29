@@ -1,5 +1,5 @@
 AWSTemplateFormatVersion: "2010-09-09"
-Description: Novvys static site — private S3 origin + CloudFront (OAC)
+Description: Novvys static site — private S3 origin + CloudFront (OAC) + POST /api/lead (Lambda)
 
 Parameters:
   BucketName:
@@ -19,6 +19,21 @@ Parameters:
     Type: String
     Default: ""
     Description: Canonical www domain (e.g. www.novvys.com). Required when ApexDomainName is set.
+  KvRestApiUrl:
+    Type: String
+    Default: ""
+    NoEcho: true
+    Description: Private KV/Redis REST endpoint used by POST /api/lead (empty = endpoint answers 503)
+  KvRestApiToken:
+    Type: String
+    Default: ""
+    NoEcho: true
+    Description: Bearer token for the KV/Redis REST endpoint (server-side only)
+  OriginVerifySecret:
+    Type: String
+    NoEcho: true
+    MinLength: 32
+    Description: Random secret CloudFront sends to the Lambda Function URL so it only accepts traffic via CloudFront
 
 Conditions:
   UseCustomDomain: !And
@@ -116,7 +131,7 @@ Resources:
             ReferrerPolicy: strict-origin-when-cross-origin
             Override: true
           ContentSecurityPolicy:
-            ContentSecurityPolicy: "default-src 'self'; base-uri 'self'; object-src 'none'; form-action 'self'; frame-ancestors 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; connect-src 'self'; manifest-src 'self'; upgrade-insecure-requests; require-trusted-types-for 'script'; trusted-types default"
+            ContentSecurityPolicy: "default-src 'self'; base-uri 'self'; object-src 'none'; form-action 'self'; frame-ancestors 'none'; script-src 'self' https://www.googletagmanager.com https://www.googleadservices.com https://googleads.g.doubleclick.net https://www.google.com; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: https://www.googletagmanager.com https://googleads.g.doubleclick.net https://www.googleadservices.com https://www.google.com https://www.google.com.br https://td.doubleclick.net; connect-src 'self' https://www.googletagmanager.com https://*.googletagmanager.com https://www.googleadservices.com https://googleads.g.doubleclick.net https://*.doubleclick.net https://www.google.com https://www.google.com.br https://pagead2.googlesyndication.com; frame-src https://td.doubleclick.net https://bid.g.doubleclick.net https://www.googletagmanager.com; manifest-src 'self'; upgrade-insecure-requests; require-trusted-types-for 'script'; trusted-types default"
             Override: true
         CustomHeadersConfig:
           Items:
@@ -129,6 +144,90 @@ Resources:
             - Header: Permissions-Policy
               Override: true
               Value: "accelerometer=(), camera=(), geolocation=(), gyroscope=(), microphone=(), payment=(), usb=()"
+
+  # ---------- POST /api/lead (atribuição privada do clique no WhatsApp) ----------
+  LeadFunctionRole:
+    Type: AWS::IAM::Role
+    Properties:
+      AssumeRolePolicyDocument:
+        Version: "2012-10-17"
+        Statement:
+          - Effect: Allow
+            Principal:
+              Service: lambda.amazonaws.com
+            Action: sts:AssumeRole
+      ManagedPolicyArns:
+        - arn:aws:iam::aws:policy/service-role/AWSLambdaBasicExecutionRole
+
+  LeadFunction:
+    Type: AWS::Lambda::Function
+    Properties:
+      Description: Novvys POST /api/lead — saves Lead ID + last Ads click in private KV
+      Runtime: nodejs22.x
+      Architectures:
+        - arm64
+      Handler: index.handler
+      MemorySize: 128
+      Timeout: 6
+      Role: !GetAtt LeadFunctionRole.Arn
+      Environment:
+        Variables:
+          NOVVYS_KV_REST_API_URL: !Ref KvRestApiUrl
+          NOVVYS_KV_REST_API_TOKEN: !Ref KvRestApiToken
+          NOVVYS_ORIGIN_VERIFY: !Ref OriginVerifySecret
+      Code:
+        # Placeholder: deploy.sh publishes server/lead/index.mjs with update-function-code.
+        ZipFile: |
+          exports.handler = async () => ({
+            statusCode: 503,
+            headers: { "Content-Type": "application/json", "Cache-Control": "no-store" },
+            body: JSON.stringify({ saved: false })
+          });
+
+  LeadFunctionLogGroup:
+    Type: AWS::Logs::LogGroup
+    Properties:
+      LogGroupName: !Sub "/aws/lambda/${LeadFunction}"
+      RetentionInDays: 14
+
+  LeadFunctionUrl:
+    Type: AWS::Lambda::Url
+    Properties:
+      TargetFunctionArn: !GetAtt LeadFunction.Arn
+      AuthType: NONE
+
+  LeadFunctionUrlPermission:
+    Type: AWS::Lambda::Permission
+    Properties:
+      FunctionName: !Ref LeadFunction
+      Action: lambda:InvokeFunctionUrl
+      Principal: "*"
+      FunctionUrlAuthType: NONE
+
+  LeadFunctionInvokePermission:
+    Type: AWS::Lambda::Permission
+    Properties:
+      FunctionName: !Ref LeadFunction
+      Action: lambda:InvokeFunction
+      Principal: "*"
+      InvokedViaFunctionUrl: true
+
+  LeadApiOriginRequestPolicy:
+    Type: AWS::CloudFront::OriginRequestPolicy
+    Properties:
+      OriginRequestPolicyConfig:
+        Name: !Sub "${BucketName}-lead-api"
+        Comment: Forward only what POST /api/lead needs
+        HeadersConfig:
+          HeaderBehavior: whitelist
+          Headers:
+            - Origin
+            - Content-Type
+            - CloudFront-Viewer-Address
+        CookiesConfig:
+          CookieBehavior: none
+        QueryStringsConfig:
+          QueryStringBehavior: none
 
   CloudFrontDistribution:
     Type: AWS::CloudFront::Distribution
@@ -156,6 +255,36 @@ Resources:
             S3OriginConfig:
               OriginAccessIdentity: ""
             OriginAccessControlId: !GetAtt OriginAccessControl.Id
+          - Id: LeadApiOrigin
+            DomainName: !Select [2, !Split ["/", !GetAtt LeadFunctionUrl.FunctionUrl]]
+            CustomOriginConfig:
+              OriginProtocolPolicy: https-only
+              HTTPSPort: 443
+              OriginSSLProtocols:
+                - TLSv1.2
+            OriginCustomHeaders:
+              - HeaderName: X-Novvys-Origin-Verify
+                HeaderValue: !Ref OriginVerifySecret
+        CacheBehaviors:
+          - PathPattern: /api/*
+            TargetOriginId: LeadApiOrigin
+            ViewerProtocolPolicy: https-only
+            AllowedMethods:
+              - GET
+              - HEAD
+              - OPTIONS
+              - PUT
+              - PATCH
+              - POST
+              - DELETE
+            CachedMethods:
+              - GET
+              - HEAD
+            Compress: false
+            # Managed-CachingDisabled
+            CachePolicyId: 4135ea2d-6df8-44a3-9df3-4b5a84be39ad
+            OriginRequestPolicyId: !Ref LeadApiOriginRequestPolicy
+            ResponseHeadersPolicyId: !Ref SecurityHeadersPolicy
         DefaultCacheBehavior:
           TargetOriginId: S3Origin
           ViewerProtocolPolicy: redirect-to-https
@@ -214,6 +343,9 @@ Outputs:
   BucketName:
     Description: S3 bucket name
     Value: !Ref S3Bucket
+  LeadFunctionName:
+    Description: Lambda behind POST /api/lead (code published by deploy.sh)
+    Value: !Ref LeadFunction
   CustomDomainConfigured:
     Description: Whether alternate domain names and ACM cert are attached to CloudFront
     Value: !If [UseCustomDomain, "yes", "no — set APEX_DOMAIN, WWW_DOMAIN, ACM_CERTIFICATE_ARN in .env and redeploy"]

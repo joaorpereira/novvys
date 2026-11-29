@@ -22,9 +22,9 @@ export function getBlogPostPath(locale: Locale, slug: string): string {
 
 export function getNavLinks(t: Translations, locale: Locale) {
   return [
-    { label: t.nav.services, href: `${getLocalePath(locale)}#servicos`, external: false },
-    { label: t.nav.cases, href: `${getLocalePath(locale)}#cases`, external: false },
-    { label: t.nav.contact, href: getWhatsAppUrl(t.whatsapp.message), external: true },
-    { label: t.nav.blog, href: getBlogPath(locale), external: false },
+    { label: t.nav.services, href: `${getLocalePath(locale)}#servicos`, external: false, whatsapp: false },
+    { label: t.nav.cases, href: `${getLocalePath(locale)}#cases`, external: false, whatsapp: false },
+    { label: t.nav.contact, href: getWhatsAppUrl(t.whatsapp.message), external: true, whatsapp: true },
+    { label: t.nav.blog, href: getBlogPath(locale), external: false, whatsapp: false },
   ];
 }

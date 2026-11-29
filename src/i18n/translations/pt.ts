@@ -253,7 +253,15 @@ export const pt: Translations = {
   },
   whatsapp: {
     ariaLabel: "Falar no WhatsApp",
-    message: "Olá! Vim pelo site da Novvys e gostaria de saber mais sobre os serviços de vocês.",
+    message: "Oi João, vim pelo site da Novvys e gostaria de conversar sobre um projeto.",
+  },
+  consent: {
+    ariaLabel: "Consentimento de cookies",
+    title: "Mensuração de anúncios",
+    body: "Com sua permissão, usamos o Google Ads para medir se um anúncio levou a um clique no WhatsApp. Isso grava identificadores de anúncio neste navegador; não usamos para personalizar anúncios. Você pode mudar a escolha quando quiser em “Preferências de cookies”, no rodapé.",
+    accept: "Aceitar mensuração",
+    reject: "Recusar",
+    manage: "Preferências de cookies",
   },
   blog: {
     sectionLabel: "Conteúdo & Insights",
