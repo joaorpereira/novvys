@@ -40,6 +40,10 @@ const t = useTranslations(locale);
 </section>
 
 <script>
+  // Import compartilhado força o Astro a emitir um arquivo .js externo: script inline
+  // seria bloqueado pela CSP (script-src sem 'unsafe-inline').
+  import "../scripts/trusted-types.ts";
+
   type ConsentChoice = Partial<Record<"ad_storage" | "ad_user_data" | "ad_personalization" | "analytics_storage", "granted">>;
   type NovvysWindow = Window & {
     readNovvysConsent?: () => { choice: ConsentChoice } | null;
