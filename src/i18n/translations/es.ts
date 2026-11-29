@@ -258,7 +258,7 @@ export const es: Translations = {
   consent: {
     ariaLabel: "Consentimiento de cookies",
     title: "Medición de anuncios",
-    body: "Con tu permiso, usamos Google Ads para medir si un anuncio llevó a un clic en WhatsApp. Esto guarda identificadores de anuncios en este navegador; no lo usamos para personalizar anuncios. Puedes cambiar tu elección cuando quieras en “Preferencias de cookies”, en el pie de página.",
+    body: "Usamos cookies de Google Ads solo para medir clics en WhatsApp que vienen de anuncios, sin personalizar anuncios. Cámbialo cuando quieras en “Preferencias de cookies”.",
     accept: "Permitir medición",
     reject: "Rechazar",
     manage: "Preferencias de cookies",
